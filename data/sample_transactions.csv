@@ -1,0 +1,1001 @@
+transaction_id,customer_id,transaction_date,order_amount,payment_method,product_category,country
+TXN_000001,CUST_0104,2024-12-09 06:20:00,97.12,Credit Card,Beauty & Personal Care,UAE
+TXN_000002,CUST_0103,2024-11-06 13:46:00,228.07,UPI / Instant Transfer,Beauty & Personal Care,UAE
+TXN_000003,CUST_0125,2024-02-25 07:22:00,208.8,Credit Card,Electronics,UAE
+TXN_000004,CUST_0105,2024-09-04 21:27:00,51.35,Digital Wallet,Sports & Outdoors,United Kingdom
+TXN_000005,CUST_0065,2024-02-13 14:19:00,510.72,Digital Wallet,Electronics,United Kingdom
+TXN_000006,CUST_0105,2024-11-01 23:38:00,21.79,Net Banking,Beauty & Personal Care,United States
+TXN_000007,CUST_0059,2024-08-28 19:24:00,72.78,Debit Card,Home & Kitchen,United States
+TXN_000008,CUST_0047,2024-01-06 05:44:00,194.83,Credit Card,Home & Kitchen,UAE
+TXN_000009,CUST_0122,2024-09-09 15:00:00,212.73,UPI / Instant Transfer,Books & Media,United Kingdom
+TXN_000010,CUST_0070,2024-04-13 14:27:00,31.4,Net Banking,Sports & Outdoors,Australia
+TXN_000011,CUST_0122,2024-11-28 02:02:00,187.6,Debit Card,Beauty & Personal Care,India
+TXN_000012,CUST_0131,2024-10-10 22:53:00,949.77,Net Banking,Electronics,UAE
+TXN_000013,CUST_0118,2024-05-14 07:33:00,119.03,UPI / Instant Transfer,Beauty & Personal Care,Singapore
+TXN_000014,CUST_0013,2024-04-03 05:43:00,230.84,Credit Card,Sports & Outdoors,UAE
+TXN_000015,CUST_0122,2024-03-05 13:28:00,39.13,UPI / Instant Transfer,Beauty & Personal Care,UAE
+TXN_000016,CUST_0024,2024-06-03 05:16:00,23.85,Debit Card,Beauty & Personal Care,United States
+TXN_000017,CUST_0032,2024-12-10 21:17:00,594.37,Debit Card,Electronics,UAE
+TXN_000018,CUST_0032,2024-05-11 02:35:00,236.62,Net Banking,Beauty & Personal Care,United Kingdom
+TXN_000019,CUST_0075,2024-02-09 10:25:00,1089.33,Credit Card,Electronics,Australia
+TXN_000020,CUST_0134,2024-03-27 00:51:00,33.55,Net Banking,Home & Kitchen,Australia
+TXN_000021,CUST_0068,2024-10-30 07:54:00,485.94,Credit Card,Electronics,United States
+TXN_000022,CUST_0104,2024-04-29 10:18:00,236.51,UPI / Instant Transfer,Fashion & Apparel,United States
+TXN_000023,CUST_0005,2024-09-06 10:37:00,120.04,Debit Card,Fashion & Apparel,United States
+TXN_000024,CUST_0071,2024-02-03 23:36:00,37.31,Credit Card,Beauty & Personal Care,Australia
+TXN_000025,CUST_0010,2024-01-22 17:51:00,122.1,UPI / Instant Transfer,Fashion & Apparel,UAE
+TXN_000026,CUST_0051,2024-03-01 13:52:00,79.71,UPI / Instant Transfer,Home & Kitchen,United Kingdom
+TXN_000027,CUST_0029,2024-06-13 00:22:00,123.38,UPI / Instant Transfer,Home & Kitchen,United States
+TXN_000028,CUST_0064,2024-05-15 09:57:00,248.18,UPI / Instant Transfer,Electronics,India
+TXN_000029,CUST_0024,2024-02-26 09:45:00,194.93,Credit Card,Home & Kitchen,Germany
+TXN_000030,CUST_0014,2024-09-06 13:36:00,105.47,Debit Card,Beauty & Personal Care,Australia
+TXN_000031,CUST_0140,2024-02-06 19:26:00,265.91,UPI / Instant Transfer,Home & Kitchen,Singapore
+TXN_000032,CUST_0051,2024-11-29 12:01:00,138.03,UPI / Instant Transfer,Beauty & Personal Care,Germany
+TXN_000033,CUST_0057,2024-06-25 08:20:00,160.58,Debit Card,Home & Kitchen,Singapore
+TXN_000034,CUST_0075,2024-04-18 03:16:00,290.65,UPI / Instant Transfer,Home & Kitchen,United States
+TXN_000035,CUST_0025,2024-04-03 18:54:00,188.5,Debit Card,Books & Media,India
+TXN_000036,CUST_0134,2024-08-11 17:21:00,25.93,Net Banking,Books & Media,UAE
+TXN_000037,CUST_0123,2024-10-13 17:31:00,230.09,Digital Wallet,Fashion & Apparel,UAE
+TXN_000038,CUST_0023,2024-01-08 20:57:00,122.61,Net Banking,Beauty & Personal Care,India
+TXN_000039,CUST_0070,2024-01-26 19:49:00,64.3,Debit Card,Fashion & Apparel,UAE
+TXN_000040,CUST_0049,2024-02-24 20:41:00,208.2,Digital Wallet,Books & Media,UAE
+TXN_000041,CUST_0053,2024-10-24 15:43:00,198.09,Credit Card,Home & Kitchen,India
+TXN_000042,CUST_0088,2024-10-05 18:04:00,34.53,Net Banking,Books & Media,India
+TXN_000043,CUST_0014,2024-02-24 04:42:00,103.16,Digital Wallet,Fashion & Apparel,Germany
+TXN_000044,CUST_0068,2024-11-25 14:58:00,259.03,Digital Wallet,Fashion & Apparel,UAE
+TXN_000045,CUST_0126,2024-03-11 17:19:00,276.12,Debit Card,Home & Kitchen,Germany
+TXN_000046,CUST_0125,2024-08-02 16:56:00,161.91,Credit Card,Fashion & Apparel,Australia
+TXN_000047,CUST_0094,2024-03-12 03:22:00,127.1,UPI / Instant Transfer,Sports & Outdoors,United States
+TXN_000048,CUST_0046,2024-06-13 19:49:00,762.06,Debit Card,Electronics,Australia
+TXN_000049,CUST_0086,2024-04-12 02:10:00,370.33,Credit Card,Home & Kitchen,UAE
+TXN_000050,CUST_0031,2024-12-03 18:32:00,782.68,Digital Wallet,Electronics,United States
+TXN_000051,CUST_0029,2024-04-07 16:19:00,141.21,Digital Wallet,Home & Kitchen,Germany
+TXN_000052,CUST_0106,2024-06-29 15:26:00,223.91,Net Banking,Electronics,Australia
+TXN_000053,CUST_0073,2024-02-23 12:29:00,189.84,Debit Card,Books & Media,Australia
+TXN_000054,CUST_0053,2024-03-16 03:34:00,117.28,Net Banking,Fashion & Apparel,UAE
+TXN_000055,CUST_0068,2024-05-22 04:36:00,171.67,Credit Card,Fashion & Apparel,United Kingdom
+TXN_000056,CUST_0112,2024-10-26 01:27:00,137.5,UPI / Instant Transfer,Fashion & Apparel,UAE
+TXN_000057,CUST_0059,2024-05-26 16:57:00,318.41,Credit Card,Home & Kitchen,United Kingdom
+TXN_000058,CUST_0130,2024-07-30 18:56:00,34.31,Digital Wallet,Books & Media,India
+TXN_000059,CUST_0109,2024-03-17 15:03:00,84.36,Debit Card,Home & Kitchen,India
+TXN_000060,CUST_0139,2024-12-30 14:13:00,50.69,Credit Card,Fashion & Apparel,Singapore
+TXN_000061,CUST_0060,2024-12-10 12:11:00,120.73,Digital Wallet,Books & Media,India
+TXN_000062,CUST_0094,2024-12-16 23:45:00,39.47,Digital Wallet,Books & Media,Australia
+TXN_000063,CUST_0130,2024-03-28 21:45:00,31.97,Debit Card,Sports & Outdoors,India
+TXN_000064,CUST_0029,2024-05-19 06:28:00,115.14,Debit Card,Electronics,Australia
+TXN_000065,CUST_0051,2024-06-15 13:42:00,28.25,UPI / Instant Transfer,Beauty & Personal Care,Germany
+TXN_000066,CUST_0041,2024-08-13 15:15:00,987.23,Debit Card,Electronics,India
+TXN_000067,CUST_0053,2024-05-26 14:20:00,224.94,Credit Card,Sports & Outdoors,Australia
+TXN_000068,CUST_0099,2024-06-30 21:28:00,394.14,Credit Card,Electronics,India
+TXN_000069,CUST_0033,2024-07-08 14:59:00,235.02,Credit Card,Books & Media,Australia
+TXN_000070,CUST_0014,2024-01-22 23:21:00,107.63,Net Banking,Sports & Outdoors,Singapore
+TXN_000071,CUST_0047,2024-03-23 07:26:00,111.08,Credit Card,Books & Media,United Kingdom
+TXN_000072,CUST_0149,2024-09-08 13:37:00,299.41,UPI / Instant Transfer,Fashion & Apparel,United Kingdom
+TXN_000073,CUST_0107,2024-01-29 20:00:00,173.79,Digital Wallet,Books & Media,Germany
+TXN_000074,CUST_0004,2024-10-03 23:54:00,149.17,Net Banking,Home & Kitchen,United Kingdom
+TXN_000075,CUST_0071,2024-08-14 18:05:00,75.1,Debit Card,Home & Kitchen,UAE
+TXN_000076,CUST_0026,2024-08-01 04:47:00,62.88,Debit Card,Sports & Outdoors,United States
+TXN_000077,CUST_0105,2024-08-27 01:34:00,67.54,Debit Card,Home & Kitchen,United States
+TXN_000078,CUST_0077,2024-06-09 12:15:00,223.59,UPI / Instant Transfer,Sports & Outdoors,Singapore
+TXN_000079,CUST_0080,2024-02-10 01:11:00,163.54,UPI / Instant Transfer,Beauty & Personal Care,Germany
+TXN_000080,CUST_0044,2024-11-15 19:46:00,99.25,Debit Card,Books & Media,United States
+TXN_000081,CUST_0148,2024-04-17 13:50:00,196.23,Digital Wallet,Electronics,India
+TXN_000082,CUST_0111,2024-04-14 22:23:00,77.53,Digital Wallet,Electronics,Australia
+TXN_000083,CUST_0084,2024-03-09 22:22:00,750.6,Net Banking,Electronics,UAE
+TXN_000084,CUST_0043,2024-06-18 11:05:00,163.16,Digital Wallet,Sports & Outdoors,UAE
+TXN_000085,CUST_0119,2024-06-12 18:45:00,284.94,Debit Card,Fashion & Apparel,Singapore
+TXN_000086,CUST_0109,2024-07-23 12:23:00,482.31,Credit Card,Electronics,India
+TXN_000087,CUST_0139,2024-09-29 02:46:00,74.71,Credit Card,Sports & Outdoors,India
+TXN_000088,CUST_0086,2024-05-07 18:35:00,77.38,Digital Wallet,Home & Kitchen,UAE
+TXN_000089,CUST_0109,2024-02-23 22:05:00,116.36,UPI / Instant Transfer,Electronics,United States
+TXN_000090,CUST_0104,2024-09-13 19:34:00,77.67,Credit Card,Fashion & Apparel,United Kingdom
+TXN_000091,CUST_0148,2024-09-16 09:18:00,869.43,Digital Wallet,Electronics,India
+TXN_000092,CUST_0014,2024-03-06 23:24:00,150.75,UPI / Instant Transfer,Books & Media,Singapore
+TXN_000093,CUST_0099,2024-05-11 09:02:00,59.28,UPI / Instant Transfer,Books & Media,Singapore
+TXN_000094,CUST_0023,2024-12-02 18:34:00,149.6,UPI / Instant Transfer,Home & Kitchen,India
+TXN_000095,CUST_0070,2024-03-12 02:21:00,259.43,Credit Card,Home & Kitchen,UAE
+TXN_000096,CUST_0058,2024-03-26 03:11:00,148.98,Debit Card,Beauty & Personal Care,United Kingdom
+TXN_000097,CUST_0046,2024-09-16 19:12:00,257.48,Debit Card,Home & Kitchen,Australia
+TXN_000098,CUST_0125,2024-07-27 19:19:00,63.16,Debit Card,Books & Media,India
+TXN_000099,CUST_0008,2024-01-27 20:13:00,32.11,Debit Card,Books & Media,United Kingdom
+TXN_000100,CUST_0110,2024-06-05 07:43:00,32.69,UPI / Instant Transfer,Books & Media,Australia
+TXN_000101,CUST_0091,2024-04-15 09:28:00,129.75,Net Banking,Sports & Outdoors,Singapore
+TXN_000102,CUST_0135,2024-08-26 05:42:00,136.13,Digital Wallet,Sports & Outdoors,United Kingdom
+TXN_000103,CUST_0007,2024-08-20 07:18:00,31.88,Debit Card,Books & Media,UAE
+TXN_000104,CUST_0120,2024-11-28 03:52:00,183.65,Digital Wallet,Sports & Outdoors,Germany
+TXN_000105,CUST_0014,2024-11-12 01:15:00,199.47,Digital Wallet,Books & Media,Australia
+TXN_000106,CUST_0062,2024-06-10 14:09:00,114.27,Debit Card,Beauty & Personal Care,Singapore
+TXN_000107,CUST_0150,2024-08-31 15:07:00,140.78,Debit Card,Fashion & Apparel,Germany
+TXN_000108,CUST_0014,2024-12-16 07:22:00,200.31,UPI / Instant Transfer,Home & Kitchen,United States
+TXN_000109,CUST_0114,2024-03-08 11:55:00,253.65,Digital Wallet,Home & Kitchen,India
+TXN_000110,CUST_0118,2024-02-28 21:09:00,173.09,Digital Wallet,Beauty & Personal Care,Australia
+TXN_000111,CUST_0061,2024-11-10 10:15:00,273.57,Net Banking,Fashion & Apparel,Germany
+TXN_000112,CUST_0030,2024-01-07 22:41:00,1138.47,Credit Card,Electronics,United Kingdom
+TXN_000113,CUST_0105,2024-07-20 18:30:00,56.1,UPI / Instant Transfer,Beauty & Personal Care,United Kingdom
+TXN_000114,CUST_0011,2024-10-26 20:15:00,208.84,Net Banking,Home & Kitchen,United Kingdom
+TXN_000115,CUST_0127,2024-03-29 17:06:00,177.85,Net Banking,Beauty & Personal Care,Germany
+TXN_000116,CUST_0150,2024-08-26 16:45:00,128.64,Digital Wallet,Sports & Outdoors,United Kingdom
+TXN_000117,CUST_0143,2024-01-27 01:40:00,1177.94,Digital Wallet,Electronics,UAE
+TXN_000118,CUST_0042,2024-01-20 02:50:00,59.91,Debit Card,Sports & Outdoors,United Kingdom
+TXN_000119,CUST_0054,2024-03-08 13:16:00,43.99,Credit Card,Sports & Outdoors,UAE
+TXN_000120,CUST_0109,2024-06-18 02:19:00,1180.76,Debit Card,Electronics,United Kingdom
+TXN_000121,CUST_0014,2024-09-26 20:18:00,852.68,Debit Card,Electronics,United States
+TXN_000122,CUST_0047,2024-05-19 17:35:00,30.44,Credit Card,Sports & Outdoors,United States
+TXN_000123,CUST_0029,2024-01-16 19:54:00,858.4,Net Banking,Electronics,Australia
+TXN_000124,CUST_0090,2024-09-23 11:56:00,1087.01,Credit Card,Electronics,Australia
+TXN_000125,CUST_0045,2024-01-29 11:20:00,1047.3,UPI / Instant Transfer,Electronics,Singapore
+TXN_000126,CUST_0020,2024-07-31 04:24:00,992.19,Debit Card,Electronics,Australia
+TXN_000127,CUST_0142,2024-07-18 06:12:00,328.6,UPI / Instant Transfer,Fashion & Apparel,Singapore
+TXN_000128,CUST_0101,2024-05-13 10:34:00,28.78,UPI / Instant Transfer,Sports & Outdoors,Germany
+TXN_000129,CUST_0136,2024-03-22 06:51:00,50.17,Debit Card,Home & Kitchen,UAE
+TXN_000130,CUST_0124,2024-12-02 23:29:00,213.95,Net Banking,Fashion & Apparel,United States
+TXN_000131,CUST_0140,2024-04-26 21:24:00,802.55,Debit Card,Electronics,Singapore
+TXN_000132,CUST_0018,2024-04-23 05:29:00,1103.54,Digital Wallet,Electronics,Germany
+TXN_000133,CUST_0050,2024-08-14 09:05:00,24.24,Net Banking,Fashion & Apparel,United States
+TXN_000134,CUST_0091,2024-04-20 15:32:00,169.73,Debit Card,Sports & Outdoors,Singapore
+TXN_000135,CUST_0140,2024-01-04 01:34:00,239.03,Credit Card,Sports & Outdoors,India
+TXN_000136,CUST_0065,2024-10-05 08:19:00,274.4,UPI / Instant Transfer,Home & Kitchen,United Kingdom
+TXN_000137,CUST_0094,2024-04-30 12:24:00,318.25,UPI / Instant Transfer,Fashion & Apparel,India
+TXN_000138,CUST_0041,2024-02-06 21:47:00,103.95,Net Banking,Home & Kitchen,United Kingdom
+TXN_000139,CUST_0089,2024-07-06 22:40:00,99.67,UPI / Instant Transfer,Books & Media,Germany
+TXN_000140,CUST_0110,2024-08-10 20:45:00,1154.07,Digital Wallet,Electronics,United States
+TXN_000141,CUST_0072,2024-09-17 10:41:00,151.59,Credit Card,Beauty & Personal Care,Singapore
+TXN_000142,CUST_0065,2024-10-24 15:29:00,75.91,UPI / Instant Transfer,Sports & Outdoors,UAE
+TXN_000143,CUST_0015,2024-01-14 05:53:00,437.75,Credit Card,Electronics,UAE
+TXN_000144,CUST_0069,2024-02-01 09:00:00,422.8,Credit Card,Home & Kitchen,Singapore
+TXN_000145,CUST_0021,2024-12-22 12:42:00,268.72,Net Banking,Fashion & Apparel,UAE
+TXN_000146,CUST_0141,2024-04-23 20:42:00,106.03,Digital Wallet,Books & Media,Singapore
+TXN_000147,CUST_0067,2024-04-23 01:28:00,326.72,UPI / Instant Transfer,Home & Kitchen,India
+TXN_000148,CUST_0031,2024-06-02 11:00:00,157.16,Net Banking,Beauty & Personal Care,Australia
+TXN_000149,CUST_0020,2024-12-29 20:49:00,70.65,Net Banking,Sports & Outdoors,United States
+TXN_000150,CUST_0058,2024-09-29 07:05:00,294.66,Net Banking,Electronics,Germany
+TXN_000151,CUST_0060,2024-02-02 00:55:00,364.57,UPI / Instant Transfer,Home & Kitchen,United Kingdom
+TXN_000152,CUST_0136,2024-05-29 04:03:00,120.27,Digital Wallet,Electronics,UAE
+TXN_000153,CUST_0093,2024-08-13 02:13:00,219.59,UPI / Instant Transfer,Fashion & Apparel,India
+TXN_000154,CUST_0123,2024-10-07 10:03:00,307.3,Net Banking,Fashion & Apparel,UAE
+TXN_000155,CUST_0094,2024-03-15 19:37:00,137.7,Net Banking,Home & Kitchen,Germany
+TXN_000156,CUST_0132,2024-04-23 16:37:00,100.54,Digital Wallet,Fashion & Apparel,Australia
+TXN_000157,CUST_0146,2024-08-30 23:17:00,100.58,Net Banking,Electronics,UAE
+TXN_000158,CUST_0074,2024-02-21 04:55:00,194.03,UPI / Instant Transfer,Fashion & Apparel,Germany
+TXN_000159,CUST_0058,2024-09-07 02:57:00,435.46,Debit Card,Home & Kitchen,Germany
+TXN_000160,CUST_0020,2024-11-16 23:17:00,1194.66,Net Banking,Electronics,Germany
+TXN_000161,CUST_0129,2024-11-22 09:56:00,248.47,Debit Card,Beauty & Personal Care,UAE
+TXN_000162,CUST_0072,2024-06-04 23:36:00,220.71,Credit Card,Sports & Outdoors,Singapore
+TXN_000163,CUST_0135,2024-09-08 19:38:00,35.34,Digital Wallet,Fashion & Apparel,UAE
+TXN_000164,CUST_0056,2024-09-29 16:05:00,168.96,Digital Wallet,Electronics,Germany
+TXN_000165,CUST_0031,2024-05-08 11:12:00,219.6,UPI / Instant Transfer,Beauty & Personal Care,United Kingdom
+TXN_000166,CUST_0041,2024-05-17 14:03:00,223.54,UPI / Instant Transfer,Fashion & Apparel,Singapore
+TXN_000167,CUST_0141,2024-01-27 16:09:00,121.23,Credit Card,Books & Media,India
+TXN_000168,CUST_0024,2024-12-18 17:26:00,268.88,Credit Card,Fashion & Apparel,India
+TXN_000169,CUST_0114,2024-05-27 07:29:00,133.12,Net Banking,Sports & Outdoors,Germany
+TXN_000170,CUST_0073,2024-01-10 03:15:00,140.27,Credit Card,Books & Media,Australia
+TXN_000171,CUST_0050,2024-10-31 23:18:00,293.39,UPI / Instant Transfer,Fashion & Apparel,Singapore
+TXN_000172,CUST_0005,2024-06-15 13:24:00,146.39,Credit Card,Fashion & Apparel,Australia
+TXN_000173,CUST_0143,2024-05-30 10:26:00,162.02,Net Banking,Fashion & Apparel,UAE
+TXN_000174,CUST_0143,2024-06-10 16:06:00,204.47,Digital Wallet,Sports & Outdoors,United States
+TXN_000175,CUST_0123,2024-05-06 21:07:00,501.89,Net Banking,Electronics,United States
+TXN_000176,CUST_0135,2024-07-03 15:53:00,338.08,Digital Wallet,Fashion & Apparel,Germany
+TXN_000177,CUST_0058,2024-10-28 16:58:00,107.11,UPI / Instant Transfer,Sports & Outdoors,Singapore
+TXN_000178,CUST_0054,2024-06-15 06:33:00,39.7,Debit Card,Fashion & Apparel,India
+TXN_000179,CUST_0090,2024-06-10 00:10:00,124.08,Debit Card,Books & Media,Singapore
+TXN_000180,CUST_0104,2024-11-09 19:45:00,107.31,Credit Card,Fashion & Apparel,India
+TXN_000181,CUST_0119,2024-08-01 21:28:00,243.4,UPI / Instant Transfer,Beauty & Personal Care,Germany
+TXN_000182,CUST_0139,2024-08-14 13:00:00,885.85,Net Banking,Electronics,India
+TXN_000183,CUST_0061,2024-12-04 04:24:00,574.16,Debit Card,Electronics,Singapore
+TXN_000184,CUST_0129,2024-12-24 06:01:00,171.39,Debit Card,Electronics,India
+TXN_000185,CUST_0133,2024-03-04 16:30:00,241.45,Credit Card,Sports & Outdoors,India
+TXN_000186,CUST_0035,2024-11-20 08:38:00,17.08,Credit Card,Books & Media,United Kingdom
+TXN_000187,CUST_0009,2024-08-13 05:26:00,390.91,Credit Card,Electronics,Australia
+TXN_000188,CUST_0131,2024-04-08 05:12:00,314.57,Net Banking,Electronics,United States
+TXN_000189,CUST_0008,2024-09-01 12:19:00,333.56,Credit Card,Home & Kitchen,United States
+TXN_000190,CUST_0105,2024-10-06 06:59:00,248.75,Net Banking,Sports & Outdoors,Australia
+TXN_000191,CUST_0123,2024-06-12 11:42:00,271.02,Debit Card,Fashion & Apparel,UAE
+TXN_000192,CUST_0086,2024-09-23 20:46:00,156.94,UPI / Instant Transfer,Home & Kitchen,Singapore
+TXN_000193,CUST_0048,2024-02-21 10:50:00,163.69,UPI / Instant Transfer,Books & Media,Australia
+TXN_000194,CUST_0046,2024-11-29 23:19:00,105.55,Digital Wallet,Beauty & Personal Care,UAE
+TXN_000195,CUST_0082,2024-01-21 06:03:00,164.53,Digital Wallet,Beauty & Personal Care,United States
+TXN_000196,CUST_0101,2024-11-01 00:09:00,175.82,Debit Card,Home & Kitchen,Singapore
+TXN_000197,CUST_0101,2024-02-09 17:04:00,217.57,Digital Wallet,Fashion & Apparel,United States
+TXN_000198,CUST_0037,2024-02-02 13:54:00,140.36,Digital Wallet,Beauty & Personal Care,Australia
+TXN_000199,CUST_0138,2024-08-20 05:26:00,122.69,Digital Wallet,Sports & Outdoors,UAE
+TXN_000200,CUST_0034,2024-03-03 21:09:00,858.85,Credit Card,Electronics,Australia
+TXN_000201,CUST_0126,2024-10-03 04:43:00,1115.32,UPI / Instant Transfer,Electronics,United Kingdom
+TXN_000202,CUST_0133,2024-06-23 01:48:00,285.49,Digital Wallet,Fashion & Apparel,United States
+TXN_000203,CUST_0016,2024-04-19 17:33:00,200.89,Debit Card,Home & Kitchen,India
+TXN_000204,CUST_0109,2024-01-12 18:46:00,90.28,UPI / Instant Transfer,Beauty & Personal Care,Australia
+TXN_000205,CUST_0110,2024-10-05 12:30:00,406.63,Net Banking,Home & Kitchen,India
+TXN_000206,CUST_0134,2024-04-27 03:16:00,68.74,Digital Wallet,Home & Kitchen,Singapore
+TXN_000207,CUST_0116,2024-02-09 09:34:00,746.48,Debit Card,Electronics,UAE
+TXN_000208,CUST_0083,2024-08-28 13:54:00,195.37,Credit Card,Beauty & Personal Care,Singapore
+TXN_000209,CUST_0058,2024-04-10 06:32:00,319.07,Debit Card,Fashion & Apparel,United Kingdom
+TXN_000210,CUST_0112,2024-11-18 18:52:00,215.86,Digital Wallet,Sports & Outdoors,Germany
+TXN_000211,CUST_0078,2024-10-16 23:08:00,249.82,Debit Card,Beauty & Personal Care,India
+TXN_000212,CUST_0133,2024-08-02 20:51:00,336.37,UPI / Instant Transfer,Fashion & Apparel,Singapore
+TXN_000213,CUST_0130,2024-02-28 21:31:00,205.33,Digital Wallet,Fashion & Apparel,United States
+TXN_000214,CUST_0095,2024-08-02 05:16:00,196.11,UPI / Instant Transfer,Books & Media,India
+TXN_000215,CUST_0059,2024-03-01 23:28:00,116.01,UPI / Instant Transfer,Sports & Outdoors,Germany
+TXN_000216,CUST_0033,2024-05-11 12:28:00,324.07,Net Banking,Home & Kitchen,India
+TXN_000217,CUST_0018,2024-07-19 08:15:00,137.49,Credit Card,Home & Kitchen,Germany
+TXN_000218,CUST_0074,2024-09-21 02:33:00,156.65,Debit Card,Home & Kitchen,United Kingdom
+TXN_000219,CUST_0022,2024-05-19 12:32:00,535.48,UPI / Instant Transfer,Electronics,United Kingdom
+TXN_000220,CUST_0101,2024-02-13 23:31:00,41.13,Net Banking,Beauty & Personal Care,India
+TXN_000221,CUST_0065,2024-07-08 07:20:00,93.67,Net Banking,Home & Kitchen,United Kingdom
+TXN_000222,CUST_0143,2024-11-17 23:16:00,26.89,Net Banking,Beauty & Personal Care,Singapore
+TXN_000223,CUST_0023,2024-05-11 14:33:00,146.9,Digital Wallet,Fashion & Apparel,UAE
+TXN_000224,CUST_0081,2024-03-17 05:02:00,404.27,UPI / Instant Transfer,Home & Kitchen,Australia
+TXN_000225,CUST_0132,2024-04-13 09:42:00,182.05,Net Banking,Books & Media,United States
+TXN_000226,CUST_0127,2024-11-13 09:21:00,349.39,Credit Card,Electronics,India
+TXN_000227,CUST_0046,2024-03-27 08:47:00,315.99,Debit Card,Home & Kitchen,United States
+TXN_000228,CUST_0140,2024-02-16 05:03:00,47.19,Debit Card,Books & Media,Australia
+TXN_000229,CUST_0103,2024-07-09 03:38:00,49.3,UPI / Instant Transfer,Home & Kitchen,United Kingdom
+TXN_000230,CUST_0050,2024-04-30 06:01:00,246.59,Debit Card,Sports & Outdoors,Singapore
+TXN_000231,CUST_0117,2024-04-24 20:16:00,60.22,Debit Card,Beauty & Personal Care,Australia
+TXN_000232,CUST_0130,2024-01-24 16:35:00,81.1,Debit Card,Beauty & Personal Care,United States
+TXN_000233,CUST_0013,2024-06-07 12:09:00,234.48,Net Banking,Books & Media,Germany
+TXN_000234,CUST_0010,2024-03-07 22:09:00,194.11,Debit Card,Books & Media,UAE
+TXN_000235,CUST_0031,2024-05-07 11:29:00,653.8,Credit Card,Electronics,Germany
+TXN_000236,CUST_0124,2024-09-04 23:37:00,48.9,Net Banking,Beauty & Personal Care,United Kingdom
+TXN_000237,CUST_0135,2024-06-22 06:11:00,52.3,Digital Wallet,Books & Media,United States
+TXN_000238,CUST_0047,2024-04-04 14:56:00,239.63,Digital Wallet,Books & Media,Singapore
+TXN_000239,CUST_0073,2024-03-17 18:13:00,248.21,Net Banking,Home & Kitchen,Australia
+TXN_000240,CUST_0030,2024-09-10 22:47:00,179.36,UPI / Instant Transfer,Books & Media,United States
+TXN_000241,CUST_0058,2024-04-22 01:00:00,339.09,Net Banking,Fashion & Apparel,Singapore
+TXN_000242,CUST_0050,2024-01-01 20:13:00,368.22,Credit Card,Electronics,United States
+TXN_000243,CUST_0039,2024-12-23 09:05:00,762.57,UPI / Instant Transfer,Electronics,UAE
+TXN_000244,CUST_0133,2024-09-28 12:13:00,224.3,UPI / Instant Transfer,Beauty & Personal Care,UAE
+TXN_000245,CUST_0057,2024-11-29 22:38:00,46.16,Net Banking,Home & Kitchen,United States
+TXN_000246,CUST_0066,2024-02-17 15:47:00,202.29,Digital Wallet,Fashion & Apparel,Germany
+TXN_000247,CUST_0144,2024-02-20 09:46:00,239.88,Credit Card,Sports & Outdoors,Singapore
+TXN_000248,CUST_0144,2024-05-18 22:46:00,1020.8,Debit Card,Electronics,Germany
+TXN_000249,CUST_0119,2024-12-07 00:17:00,405.23,Digital Wallet,Home & Kitchen,Singapore
+TXN_000250,CUST_0045,2024-06-14 04:11:00,1059.38,UPI / Instant Transfer,Electronics,Germany
+TXN_000251,CUST_0045,2024-09-05 20:39:00,828.08,UPI / Instant Transfer,Electronics,Singapore
+TXN_000252,CUST_0002,2024-06-15 05:28:00,130.63,Net Banking,Beauty & Personal Care,Germany
+TXN_000253,CUST_0134,2024-06-21 14:34:00,120.25,UPI / Instant Transfer,Beauty & Personal Care,Singapore
+TXN_000254,CUST_0123,2024-09-25 23:32:00,197.44,Digital Wallet,Home & Kitchen,Singapore
+TXN_000255,CUST_0037,2024-03-25 03:03:00,40.95,Net Banking,Sports & Outdoors,United Kingdom
+TXN_000256,CUST_0082,2024-02-17 16:53:00,79.51,Debit Card,Beauty & Personal Care,UAE
+TXN_000257,CUST_0112,2024-04-06 23:04:00,74.87,Debit Card,Beauty & Personal Care,UAE
+TXN_000258,CUST_0045,2024-04-15 07:37:00,215.51,Credit Card,Fashion & Apparel,United States
+TXN_000259,CUST_0109,2024-07-03 14:43:00,113.55,Digital Wallet,Home & Kitchen,United States
+TXN_000260,CUST_0021,2024-04-23 03:38:00,240.88,Credit Card,Home & Kitchen,Germany
+TXN_000261,CUST_0146,2024-06-07 02:46:00,156.9,Debit Card,Fashion & Apparel,United Kingdom
+TXN_000262,CUST_0038,2024-01-07 17:14:00,236.54,Credit Card,Home & Kitchen,Australia
+TXN_000263,CUST_0011,2024-04-16 03:22:00,102.37,Digital Wallet,Books & Media,UAE
+TXN_000264,CUST_0115,2024-07-01 16:56:00,87.87,Debit Card,Sports & Outdoors,India
+TXN_000265,CUST_0009,2024-05-31 01:24:00,967.68,Digital Wallet,Electronics,United States
+TXN_000266,CUST_0043,2024-10-04 21:42:00,227.54,Net Banking,Books & Media,Germany
+TXN_000267,CUST_0061,2024-01-19 08:39:00,284.26,UPI / Instant Transfer,Home & Kitchen,Australia
+TXN_000268,CUST_0014,2024-03-31 21:28:00,231.51,Debit Card,Books & Media,United Kingdom
+TXN_000269,CUST_0084,2024-11-28 16:16:00,135.39,UPI / Instant Transfer,Books & Media,Singapore
+TXN_000270,CUST_0128,2024-12-28 13:16:00,216.8,Digital Wallet,Electronics,Australia
+TXN_000271,CUST_0107,2024-04-06 19:36:00,44.02,Net Banking,Home & Kitchen,India
+TXN_000272,CUST_0147,2024-06-10 05:33:00,247.49,Digital Wallet,Books & Media,United States
+TXN_000273,CUST_0113,2024-11-13 20:13:00,282.61,Net Banking,Fashion & Apparel,India
+TXN_000274,CUST_0001,2024-04-22 05:09:00,308.76,Net Banking,Fashion & Apparel,United Kingdom
+TXN_000275,CUST_0090,2024-10-17 20:19:00,102.23,UPI / Instant Transfer,Sports & Outdoors,United Kingdom
+TXN_000276,CUST_0050,2024-10-20 01:30:00,47.99,Net Banking,Fashion & Apparel,UAE
+TXN_000277,CUST_0073,2024-05-16 23:34:00,1168.92,Net Banking,Electronics,India
+TXN_000278,CUST_0080,2024-08-09 19:50:00,50.31,Net Banking,Beauty & Personal Care,Germany
+TXN_000279,CUST_0079,2024-09-24 22:24:00,129.0,Digital Wallet,Sports & Outdoors,India
+TXN_000280,CUST_0077,2024-09-09 07:10:00,553.7,UPI / Instant Transfer,Electronics,India
+TXN_000281,CUST_0092,2024-12-15 03:35:00,87.06,UPI / Instant Transfer,Books & Media,United States
+TXN_000282,CUST_0057,2024-05-04 21:37:00,264.76,UPI / Instant Transfer,Fashion & Apparel,India
+TXN_000283,CUST_0088,2024-05-19 16:04:00,66.61,UPI / Instant Transfer,Fashion & Apparel,Australia
+TXN_000284,CUST_0073,2024-10-17 16:18:00,171.74,Digital Wallet,Home & Kitchen,UAE
+TXN_000285,CUST_0051,2024-12-03 06:54:00,349.2,Digital Wallet,Home & Kitchen,UAE
+TXN_000286,CUST_0074,2024-04-11 22:20:00,96.27,Credit Card,Sports & Outdoors,UAE
+TXN_000287,CUST_0022,2024-05-08 12:44:00,142.42,UPI / Instant Transfer,Beauty & Personal Care,Germany
+TXN_000288,CUST_0141,2024-11-25 18:48:00,205.02,Credit Card,Books & Media,Singapore
+TXN_000289,CUST_0091,2024-12-16 18:03:00,205.12,Digital Wallet,Fashion & Apparel,UAE
+TXN_000290,CUST_0109,2024-02-15 02:37:00,66.16,UPI / Instant Transfer,Books & Media,Australia
+TXN_000291,CUST_0049,2024-04-03 04:52:00,179.02,UPI / Instant Transfer,Fashion & Apparel,Germany
+TXN_000292,CUST_0088,2024-09-09 05:24:00,204.85,Credit Card,Sports & Outdoors,Germany
+TXN_000293,CUST_0020,2024-01-17 02:07:00,857.94,Credit Card,Electronics,Australia
+TXN_000294,CUST_0085,2024-07-25 19:46:00,33.35,Net Banking,Books & Media,Singapore
+TXN_000295,CUST_0012,2024-08-05 14:21:00,85.85,Digital Wallet,Beauty & Personal Care,Australia
+TXN_000296,CUST_0067,2024-12-09 23:56:00,31.97,Credit Card,Sports & Outdoors,Germany
+TXN_000297,CUST_0101,2024-04-24 22:54:00,200.46,Debit Card,Beauty & Personal Care,United States
+TXN_000298,CUST_0107,2024-08-10 14:22:00,395.41,Credit Card,Home & Kitchen,Australia
+TXN_000299,CUST_0106,2024-02-27 12:18:00,298.88,Debit Card,Fashion & Apparel,United States
+TXN_000300,CUST_0071,2024-05-21 03:47:00,720.96,Debit Card,Electronics,India
+TXN_000301,CUST_0080,2024-02-18 09:58:00,48.41,UPI / Instant Transfer,Fashion & Apparel,Australia
+TXN_000302,CUST_0063,2024-02-15 12:42:00,213.78,UPI / Instant Transfer,Sports & Outdoors,Australia
+TXN_000303,CUST_0083,2024-09-10 23:41:00,1004.41,UPI / Instant Transfer,Electronics,United States
+TXN_000304,CUST_0110,2024-06-23 05:46:00,1147.05,Credit Card,Electronics,Germany
+TXN_000305,CUST_0133,2024-03-31 00:23:00,380.06,Debit Card,Home & Kitchen,United Kingdom
+TXN_000306,CUST_0065,2024-09-10 09:10:00,333.83,Digital Wallet,Fashion & Apparel,UAE
+TXN_000307,CUST_0123,2024-08-19 02:39:00,209.42,UPI / Instant Transfer,Beauty & Personal Care,Australia
+TXN_000308,CUST_0127,2024-12-26 16:16:00,177.63,Net Banking,Fashion & Apparel,UAE
+TXN_000309,CUST_0101,2024-06-22 15:59:00,870.54,UPI / Instant Transfer,Electronics,United Kingdom
+TXN_000310,CUST_0147,2024-08-27 23:37:00,154.69,Credit Card,Home & Kitchen,United Kingdom
+TXN_000311,CUST_0027,2024-02-25 09:22:00,242.04,Debit Card,Sports & Outdoors,Germany
+TXN_000312,CUST_0147,2024-10-14 14:01:00,170.4,Net Banking,Electronics,UAE
+TXN_000313,CUST_0129,2024-04-09 20:20:00,166.79,Digital Wallet,Sports & Outdoors,Germany
+TXN_000314,CUST_0145,2024-11-18 22:46:00,83.6,Net Banking,Sports & Outdoors,Singapore
+TXN_000315,CUST_0063,2024-06-25 20:12:00,241.09,Credit Card,Fashion & Apparel,UAE
+TXN_000316,CUST_0004,2024-12-02 20:30:00,242.89,Credit Card,Books & Media,UAE
+TXN_000317,CUST_0107,2024-08-22 06:20:00,47.88,Credit Card,Books & Media,United States
+TXN_000318,CUST_0053,2024-01-08 00:14:00,46.23,Debit Card,Home & Kitchen,United States
+TXN_000319,CUST_0120,2024-07-21 16:17:00,233.46,Credit Card,Sports & Outdoors,Australia
+TXN_000320,CUST_0147,2024-08-30 19:54:00,232.5,Credit Card,Fashion & Apparel,United States
+TXN_000321,CUST_0138,2024-01-19 05:54:00,131.03,Credit Card,Books & Media,United Kingdom
+TXN_000322,CUST_0071,2024-05-28 19:16:00,162.16,Net Banking,Books & Media,Singapore
+TXN_000323,CUST_0074,2024-01-01 17:54:00,283.66,Net Banking,Home & Kitchen,UAE
+TXN_000324,CUST_0090,2024-03-11 23:43:00,242.67,Digital Wallet,Beauty & Personal Care,United States
+TXN_000325,CUST_0092,2024-08-25 17:28:00,183.04,Digital Wallet,Electronics,Singapore
+TXN_000326,CUST_0147,2024-03-01 18:11:00,58.96,Debit Card,Books & Media,Germany
+TXN_000327,CUST_0118,2024-07-17 04:48:00,178.58,Debit Card,Beauty & Personal Care,India
+TXN_000328,CUST_0055,2024-12-02 17:49:00,227.24,Credit Card,Sports & Outdoors,UAE
+TXN_000329,CUST_0108,2024-10-22 01:37:00,118.09,Net Banking,Beauty & Personal Care,Singapore
+TXN_000330,CUST_0096,2024-08-13 13:45:00,250.64,Credit Card,Electronics,India
+TXN_000331,CUST_0036,2024-12-25 19:19:00,170.43,UPI / Instant Transfer,Beauty & Personal Care,UAE
+TXN_000332,CUST_0058,2024-05-03 00:39:00,86.87,Net Banking,Sports & Outdoors,Singapore
+TXN_000333,CUST_0146,2024-09-14 10:01:00,52.89,Debit Card,Books & Media,Australia
+TXN_000334,CUST_0104,2024-07-26 12:55:00,79.09,Digital Wallet,Books & Media,Singapore
+TXN_000335,CUST_0123,2024-01-31 14:27:00,78.39,Net Banking,Fashion & Apparel,United States
+TXN_000336,CUST_0110,2024-09-20 01:06:00,55.65,UPI / Instant Transfer,Sports & Outdoors,United Kingdom
+TXN_000337,CUST_0040,2024-02-05 04:20:00,154.08,Credit Card,Beauty & Personal Care,United States
+TXN_000338,CUST_0029,2024-04-22 16:02:00,84.75,Debit Card,Home & Kitchen,Germany
+TXN_000339,CUST_0019,2024-09-23 03:42:00,48.25,Digital Wallet,Beauty & Personal Care,UAE
+TXN_000340,CUST_0008,2024-10-05 00:47:00,42.87,Digital Wallet,Sports & Outdoors,Singapore
+TXN_000341,CUST_0040,2024-01-21 04:15:00,178.14,Digital Wallet,Home & Kitchen,United States
+TXN_000342,CUST_0014,2024-02-22 03:23:00,54.27,UPI / Instant Transfer,Sports & Outdoors,Australia
+TXN_000343,CUST_0008,2024-05-29 15:23:00,145.95,Digital Wallet,Home & Kitchen,United States
+TXN_000344,CUST_0111,2024-01-27 10:18:00,172.55,Digital Wallet,Books & Media,Germany
+TXN_000345,CUST_0010,2024-03-03 22:32:00,313.58,Debit Card,Home & Kitchen,Germany
+TXN_000346,CUST_0018,2024-03-27 04:35:00,56.36,Digital Wallet,Beauty & Personal Care,UAE
+TXN_000347,CUST_0039,2024-01-12 07:22:00,218.61,Credit Card,Sports & Outdoors,UAE
+TXN_000348,CUST_0029,2024-04-03 14:57:00,33.65,UPI / Instant Transfer,Home & Kitchen,Germany
+TXN_000349,CUST_0125,2024-08-19 07:16:00,26.23,Debit Card,Fashion & Apparel,Australia
+TXN_000350,CUST_0124,2024-01-15 05:34:00,15.64,Credit Card,Beauty & Personal Care,India
+TXN_000351,CUST_0134,2024-01-24 13:38:00,1039.0,Digital Wallet,Electronics,UAE
+TXN_000352,CUST_0051,2024-09-26 18:04:00,22.65,UPI / Instant Transfer,Books & Media,United States
+TXN_000353,CUST_0146,2024-03-02 09:00:00,1132.73,Digital Wallet,Electronics,India
+TXN_000354,CUST_0117,2024-04-29 23:13:00,69.49,Digital Wallet,Books & Media,United Kingdom
+TXN_000355,CUST_0024,2024-09-11 16:12:00,395.75,Digital Wallet,Electronics,Singapore
+TXN_000356,CUST_0090,2024-03-07 13:26:00,167.06,Net Banking,Beauty & Personal Care,Singapore
+TXN_000357,CUST_0062,2024-05-19 18:43:00,195.04,Credit Card,Books & Media,India
+TXN_000358,CUST_0041,2024-04-28 00:58:00,83.71,Digital Wallet,Sports & Outdoors,UAE
+TXN_000359,CUST_0035,2024-12-03 18:36:00,169.75,UPI / Instant Transfer,Sports & Outdoors,Germany
+TXN_000360,CUST_0102,2024-09-15 03:18:00,233.63,Debit Card,Fashion & Apparel,Australia
+TXN_000361,CUST_0137,2024-03-31 06:08:00,168.37,Debit Card,Sports & Outdoors,Germany
+TXN_000362,CUST_0015,2024-05-18 05:16:00,248.32,Net Banking,Sports & Outdoors,United Kingdom
+TXN_000363,CUST_0020,2024-07-16 19:09:00,294.37,UPI / Instant Transfer,Electronics,India
+TXN_000364,CUST_0117,2024-07-24 19:07:00,1041.72,Credit Card,Electronics,India
+TXN_000365,CUST_0053,2024-05-09 06:46:00,265.58,Digital Wallet,Fashion & Apparel,India
+TXN_000366,CUST_0053,2024-04-01 22:22:00,207.37,Digital Wallet,Beauty & Personal Care,United States
+TXN_000367,CUST_0139,2024-04-28 09:25:00,64.28,Credit Card,Beauty & Personal Care,United Kingdom
+TXN_000368,CUST_0013,2024-06-18 02:50:00,231.49,Digital Wallet,Books & Media,UAE
+TXN_000369,CUST_0039,2024-11-09 05:02:00,150.89,Digital Wallet,Electronics,Germany
+TXN_000370,CUST_0089,2024-10-09 18:29:00,180.06,Net Banking,Fashion & Apparel,United Kingdom
+TXN_000371,CUST_0088,2024-12-19 13:55:00,297.1,Debit Card,Home & Kitchen,Singapore
+TXN_000372,CUST_0034,2024-04-05 01:43:00,170.32,Credit Card,Beauty & Personal Care,UAE
+TXN_000373,CUST_0146,2024-03-13 20:27:00,137.62,Digital Wallet,Beauty & Personal Care,United States
+TXN_000374,CUST_0047,2024-01-03 11:16:00,239.38,Digital Wallet,Home & Kitchen,Australia
+TXN_000375,CUST_0053,2024-05-26 08:38:00,384.31,Net Banking,Home & Kitchen,Singapore
+TXN_000376,CUST_0113,2024-03-29 17:01:00,226.85,Credit Card,Beauty & Personal Care,United Kingdom
+TXN_000377,CUST_0059,2024-02-27 03:22:00,217.02,Credit Card,Fashion & Apparel,Singapore
+TXN_000378,CUST_0129,2024-10-21 07:00:00,163.37,Net Banking,Sports & Outdoors,India
+TXN_000379,CUST_0042,2024-04-28 11:37:00,35.53,Digital Wallet,Books & Media,Australia
+TXN_000380,CUST_0042,2024-03-24 20:19:00,25.15,Debit Card,Books & Media,United States
+TXN_000381,CUST_0021,2024-07-06 15:18:00,162.12,Debit Card,Fashion & Apparel,Australia
+TXN_000382,CUST_0112,2024-04-29 16:42:00,33.25,Credit Card,Books & Media,Australia
+TXN_000383,CUST_0028,2024-07-08 20:15:00,424.08,Net Banking,Electronics,Australia
+TXN_000384,CUST_0004,2024-10-18 07:16:00,187.48,Digital Wallet,Home & Kitchen,United Kingdom
+TXN_000385,CUST_0078,2024-10-30 17:27:00,116.32,UPI / Instant Transfer,Books & Media,India
+TXN_000386,CUST_0101,2024-08-15 05:03:00,74.41,Digital Wallet,Fashion & Apparel,Australia
+TXN_000387,CUST_0036,2024-02-22 10:35:00,38.93,UPI / Instant Transfer,Beauty & Personal Care,Australia
+TXN_000388,CUST_0022,2024-08-06 14:47:00,210.78,Debit Card,Electronics,Singapore
+TXN_000389,CUST_0142,2024-09-09 16:15:00,836.85,Debit Card,Electronics,United Kingdom
+TXN_000390,CUST_0143,2024-02-26 13:14:00,253.85,Net Banking,Home & Kitchen,Singapore
+TXN_000391,CUST_0133,2024-10-12 12:23:00,484.77,Digital Wallet,Electronics,UAE
+TXN_000392,CUST_0144,2024-04-14 14:18:00,111.37,Credit Card,Books & Media,United States
+TXN_000393,CUST_0065,2024-09-29 00:23:00,60.72,UPI / Instant Transfer,Electronics,United Kingdom
+TXN_000394,CUST_0130,2024-01-14 06:48:00,67.21,Digital Wallet,Home & Kitchen,United Kingdom
+TXN_000395,CUST_0045,2024-06-02 08:30:00,227.49,Credit Card,Books & Media,UAE
+TXN_000396,CUST_0073,2024-11-11 17:39:00,16.98,Net Banking,Sports & Outdoors,UAE
+TXN_000397,CUST_0134,2024-10-20 20:50:00,784.52,UPI / Instant Transfer,Electronics,Australia
+TXN_000398,CUST_0066,2024-08-26 08:11:00,107.11,Digital Wallet,Fashion & Apparel,United Kingdom
+TXN_000399,CUST_0016,2024-11-10 20:01:00,253.81,Credit Card,Fashion & Apparel,India
+TXN_000400,CUST_0082,2024-02-28 05:53:00,427.0,Debit Card,Home & Kitchen,Singapore
+TXN_000401,CUST_0067,2024-07-07 13:33:00,155.37,UPI / Instant Transfer,Sports & Outdoors,United Kingdom
+TXN_000402,CUST_0094,2024-07-21 04:55:00,75.3,Credit Card,Books & Media,United States
+TXN_000403,CUST_0121,2024-10-06 21:01:00,148.41,UPI / Instant Transfer,Beauty & Personal Care,UAE
+TXN_000404,CUST_0037,2024-09-08 19:47:00,307.99,UPI / Instant Transfer,Fashion & Apparel,UAE
+TXN_000405,CUST_0081,2024-10-16 08:04:00,84.95,UPI / Instant Transfer,Beauty & Personal Care,India
+TXN_000406,CUST_0141,2024-12-08 18:17:00,217.5,Digital Wallet,Books & Media,UAE
+TXN_000407,CUST_0005,2024-04-03 15:35:00,35.18,Digital Wallet,Books & Media,UAE
+TXN_000408,CUST_0068,2024-01-14 05:02:00,173.43,Debit Card,Books & Media,Australia
+TXN_000409,CUST_0113,2024-02-06 09:14:00,20.31,Net Banking,Books & Media,Australia
+TXN_000410,CUST_0141,2024-07-11 15:21:00,407.39,UPI / Instant Transfer,Home & Kitchen,India
+TXN_000411,CUST_0149,2024-02-10 10:56:00,205.87,Net Banking,Books & Media,UAE
+TXN_000412,CUST_0060,2024-04-18 09:13:00,180.06,Debit Card,Fashion & Apparel,Singapore
+TXN_000413,CUST_0035,2024-08-16 00:21:00,239.92,Digital Wallet,Beauty & Personal Care,United Kingdom
+TXN_000414,CUST_0129,2024-09-12 02:33:00,241.93,Digital Wallet,Beauty & Personal Care,Singapore
+TXN_000415,CUST_0115,2024-03-24 19:06:00,201.54,Digital Wallet,Beauty & Personal Care,Australia
+TXN_000416,CUST_0009,2024-08-21 11:32:00,313.14,Debit Card,Fashion & Apparel,Singapore
+TXN_000417,CUST_0119,2024-05-13 21:39:00,94.6,Credit Card,Sports & Outdoors,United States
+TXN_000418,CUST_0128,2024-08-14 11:58:00,145.29,UPI / Instant Transfer,Fashion & Apparel,United Kingdom
+TXN_000419,CUST_0093,2024-05-10 11:29:00,28.86,Net Banking,Books & Media,United Kingdom
+TXN_000420,CUST_0009,2024-05-01 19:14:00,224.84,Debit Card,Fashion & Apparel,United Kingdom
+TXN_000421,CUST_0048,2024-05-28 20:47:00,130.27,UPI / Instant Transfer,Fashion & Apparel,United Kingdom
+TXN_000422,CUST_0119,2024-10-02 16:59:00,29.09,Credit Card,Sports & Outdoors,Singapore
+TXN_000423,CUST_0125,2024-11-15 21:47:00,284.58,UPI / Instant Transfer,Fashion & Apparel,Singapore
+TXN_000424,CUST_0114,2024-05-19 05:19:00,215.58,Digital Wallet,Books & Media,India
+TXN_000425,CUST_0056,2024-01-16 04:34:00,216.51,UPI / Instant Transfer,Books & Media,United States
+TXN_000426,CUST_0005,2024-02-29 01:48:00,168.8,Debit Card,Sports & Outdoors,Australia
+TXN_000427,CUST_0005,2024-05-29 01:53:00,631.0,Net Banking,Electronics,UAE
+TXN_000428,CUST_0014,2024-02-12 22:11:00,39.02,Credit Card,Books & Media,Australia
+TXN_000429,CUST_0044,2024-08-25 23:23:00,1177.6,Net Banking,Electronics,India
+TXN_000430,CUST_0133,2024-07-11 06:42:00,88.94,Digital Wallet,Beauty & Personal Care,Australia
+TXN_000431,CUST_0061,2024-05-11 12:35:00,46.56,Credit Card,Fashion & Apparel,Australia
+TXN_000432,CUST_0056,2024-04-27 12:22:00,129.61,UPI / Instant Transfer,Books & Media,Germany
+TXN_000433,CUST_0137,2024-04-17 15:34:00,227.63,Credit Card,Home & Kitchen,UAE
+TXN_000434,CUST_0031,2024-12-09 06:03:00,78.78,Debit Card,Books & Media,United States
+TXN_000435,CUST_0116,2024-11-28 00:13:00,184.33,UPI / Instant Transfer,Home & Kitchen,Australia
+TXN_000436,CUST_0105,2024-05-09 20:19:00,117.5,Debit Card,Beauty & Personal Care,Singapore
+TXN_000437,CUST_0055,2024-11-25 04:37:00,887.17,Net Banking,Electronics,Australia
+TXN_000438,CUST_0119,2024-04-26 11:03:00,197.02,UPI / Instant Transfer,Beauty & Personal Care,Singapore
+TXN_000439,CUST_0144,2024-01-31 18:31:00,25.54,Debit Card,Sports & Outdoors,Singapore
+TXN_000440,CUST_0018,2024-05-17 10:24:00,172.27,Digital Wallet,Books & Media,UAE
+TXN_000441,CUST_0042,2024-04-29 12:23:00,591.89,Net Banking,Electronics,United Kingdom
+TXN_000442,CUST_0075,2024-07-13 21:29:00,940.33,Digital Wallet,Electronics,India
+TXN_000443,CUST_0046,2024-12-10 06:42:00,615.89,Credit Card,Electronics,Australia
+TXN_000444,CUST_0131,2024-12-29 12:18:00,122.05,Digital Wallet,Beauty & Personal Care,India
+TXN_000445,CUST_0001,2024-05-26 14:03:00,92.62,Debit Card,Books & Media,United States
+TXN_000446,CUST_0133,2024-05-24 13:05:00,85.34,Debit Card,Beauty & Personal Care,United States
+TXN_000447,CUST_0065,2024-08-21 22:53:00,302.21,UPI / Instant Transfer,Electronics,Singapore
+TXN_000448,CUST_0089,2024-08-17 23:34:00,76.71,Digital Wallet,Books & Media,India
+TXN_000449,CUST_0015,2024-08-23 17:41:00,47.86,Credit Card,Sports & Outdoors,Australia
+TXN_000450,CUST_0017,2024-03-04 04:12:00,85.95,Net Banking,Beauty & Personal Care,Singapore
+TXN_000451,CUST_0004,2024-02-03 04:50:00,189.42,Debit Card,Home & Kitchen,Australia
+TXN_000452,CUST_0096,2024-03-23 22:05:00,94.78,Debit Card,Fashion & Apparel,UAE
+TXN_000453,CUST_0009,2024-12-30 00:54:00,340.86,Credit Card,Electronics,Singapore
+TXN_000454,CUST_0028,2024-10-08 06:54:00,169.43,UPI / Instant Transfer,Books & Media,Germany
+TXN_000455,CUST_0113,2024-06-14 12:30:00,591.99,Digital Wallet,Electronics,United States
+TXN_000456,CUST_0018,2024-02-25 19:33:00,121.65,Debit Card,Sports & Outdoors,Germany
+TXN_000457,CUST_0103,2024-08-30 12:17:00,88.45,Net Banking,Books & Media,India
+TXN_000458,CUST_0137,2024-01-17 03:59:00,31.62,UPI / Instant Transfer,Books & Media,India
+TXN_000459,CUST_0067,2024-05-31 04:29:00,68.61,UPI / Instant Transfer,Sports & Outdoors,Australia
+TXN_000460,CUST_0039,2024-02-16 09:58:00,226.48,UPI / Instant Transfer,Fashion & Apparel,United Kingdom
+TXN_000461,CUST_0126,2024-01-04 01:00:00,123.35,UPI / Instant Transfer,Sports & Outdoors,Germany
+TXN_000462,CUST_0111,2024-10-18 04:43:00,233.27,Credit Card,Books & Media,Singapore
+TXN_000463,CUST_0114,2024-10-24 14:55:00,248.3,Digital Wallet,Beauty & Personal Care,Australia
+TXN_000464,CUST_0078,2024-11-30 17:12:00,1047.35,Digital Wallet,Electronics,Germany
+TXN_000465,CUST_0003,2024-10-22 01:05:00,326.18,UPI / Instant Transfer,Home & Kitchen,India
+TXN_000466,CUST_0049,2024-01-27 06:35:00,254.73,Debit Card,Home & Kitchen,Australia
+TXN_000467,CUST_0065,2024-10-08 19:11:00,203.28,Digital Wallet,Home & Kitchen,UAE
+TXN_000468,CUST_0064,2024-02-19 04:10:00,221.58,Digital Wallet,Sports & Outdoors,Singapore
+TXN_000469,CUST_0061,2024-12-24 02:24:00,239.83,Credit Card,Books & Media,Australia
+TXN_000470,CUST_0032,2024-11-30 11:47:00,239.69,UPI / Instant Transfer,Beauty & Personal Care,UAE
+TXN_000471,CUST_0032,2024-07-16 16:05:00,25.2,UPI / Instant Transfer,Beauty & Personal Care,Australia
+TXN_000472,CUST_0088,2024-04-27 00:24:00,153.75,Net Banking,Beauty & Personal Care,Germany
+TXN_000473,CUST_0011,2024-08-18 20:26:00,97.76,Digital Wallet,Books & Media,United Kingdom
+TXN_000474,CUST_0061,2024-03-28 05:53:00,70.03,Digital Wallet,Sports & Outdoors,Australia
+TXN_000475,CUST_0090,2024-08-31 03:57:00,404.38,Credit Card,Home & Kitchen,United Kingdom
+TXN_000476,CUST_0006,2024-04-05 01:05:00,182.51,Net Banking,Sports & Outdoors,UAE
+TXN_000477,CUST_0034,2024-04-16 23:05:00,246.39,UPI / Instant Transfer,Books & Media,Germany
+TXN_000478,CUST_0111,2024-02-04 16:57:00,119.67,Net Banking,Sports & Outdoors,Australia
+TXN_000479,CUST_0148,2024-02-21 08:02:00,154.82,Net Banking,Books & Media,India
+TXN_000480,CUST_0137,2024-08-03 06:06:00,185.26,Credit Card,Beauty & Personal Care,Australia
+TXN_000481,CUST_0086,2024-03-15 03:53:00,155.41,Digital Wallet,Books & Media,India
+TXN_000482,CUST_0058,2024-07-15 08:32:00,118.03,UPI / Instant Transfer,Sports & Outdoors,United Kingdom
+TXN_000483,CUST_0003,2024-07-08 17:58:00,484.26,Debit Card,Electronics,Australia
+TXN_000484,CUST_0013,2024-01-09 06:18:00,189.03,Credit Card,Beauty & Personal Care,Australia
+TXN_000485,CUST_0039,2024-06-19 10:38:00,451.93,Net Banking,Electronics,UAE
+TXN_000486,CUST_0072,2024-09-09 21:21:00,107.65,UPI / Instant Transfer,Books & Media,India
+TXN_000487,CUST_0122,2024-06-08 04:57:00,79.5,Net Banking,Sports & Outdoors,United Kingdom
+TXN_000488,CUST_0032,2024-07-16 04:39:00,101.2,UPI / Instant Transfer,Sports & Outdoors,Germany
+TXN_000489,CUST_0047,2024-10-11 09:36:00,100.16,Net Banking,Electronics,India
+TXN_000490,CUST_0132,2024-10-12 10:48:00,246.45,Debit Card,Home & Kitchen,Singapore
+TXN_000491,CUST_0140,2024-04-16 02:37:00,158.69,Credit Card,Books & Media,India
+TXN_000492,CUST_0004,2024-10-25 12:41:00,141.47,Net Banking,Books & Media,Australia
+TXN_000493,CUST_0104,2024-04-10 02:07:00,40.91,Credit Card,Home & Kitchen,Australia
+TXN_000494,CUST_0133,2024-01-04 09:04:00,250.91,Digital Wallet,Fashion & Apparel,United States
+TXN_000495,CUST_0055,2024-09-01 04:47:00,238.09,Net Banking,Books & Media,India
+TXN_000496,CUST_0060,2024-06-15 16:17:00,133.38,Debit Card,Books & Media,UAE
+TXN_000497,CUST_0055,2024-06-02 01:11:00,146.59,Digital Wallet,Sports & Outdoors,India
+TXN_000498,CUST_0135,2024-11-29 09:07:00,110.95,UPI / Instant Transfer,Fashion & Apparel,United States
+TXN_000499,CUST_0086,2024-03-25 09:44:00,303.46,Debit Card,Fashion & Apparel,Germany
+TXN_000500,CUST_0149,2024-06-08 23:06:00,74.92,Credit Card,Sports & Outdoors,Germany
+TXN_000501,CUST_0143,2024-09-23 06:23:00,71.2,UPI / Instant Transfer,Home & Kitchen,Germany
+TXN_000502,CUST_0063,2024-10-25 08:08:00,20.47,Debit Card,Beauty & Personal Care,Germany
+TXN_000503,CUST_0071,2024-03-28 06:50:00,230.13,Digital Wallet,Beauty & Personal Care,UAE
+TXN_000504,CUST_0123,2024-07-22 17:33:00,217.48,UPI / Instant Transfer,Books & Media,Germany
+TXN_000505,CUST_0058,2024-06-04 21:34:00,230.5,Credit Card,Books & Media,Australia
+TXN_000506,CUST_0064,2024-04-30 17:45:00,190.71,Credit Card,Fashion & Apparel,Germany
+TXN_000507,CUST_0031,2024-05-31 22:18:00,162.77,Credit Card,Sports & Outdoors,India
+TXN_000508,CUST_0109,2024-09-13 06:33:00,29.62,Debit Card,Sports & Outdoors,UAE
+TXN_000509,CUST_0040,2024-11-11 00:42:00,228.25,Credit Card,Fashion & Apparel,India
+TXN_000510,CUST_0018,2024-11-12 04:43:00,45.0,UPI / Instant Transfer,Beauty & Personal Care,Australia
+TXN_000511,CUST_0030,2024-02-11 09:01:00,40.78,Net Banking,Books & Media,Australia
+TXN_000512,CUST_0112,2024-12-08 00:41:00,41.52,Net Banking,Fashion & Apparel,United Kingdom
+TXN_000513,CUST_0142,2024-06-10 11:07:00,242.93,Debit Card,Beauty & Personal Care,UAE
+TXN_000514,CUST_0100,2024-02-11 04:10:00,146.05,UPI / Instant Transfer,Beauty & Personal Care,Singapore
+TXN_000515,CUST_0105,2024-02-19 01:13:00,152.3,Credit Card,Sports & Outdoors,United States
+TXN_000516,CUST_0115,2024-10-28 01:08:00,128.32,Digital Wallet,Home & Kitchen,India
+TXN_000517,CUST_0087,2024-10-20 20:46:00,79.62,UPI / Instant Transfer,Home & Kitchen,United States
+TXN_000518,CUST_0033,2024-05-17 22:06:00,778.62,Credit Card,Electronics,India
+TXN_000519,CUST_0027,2024-08-06 04:08:00,219.74,UPI / Instant Transfer,Books & Media,Singapore
+TXN_000520,CUST_0073,2024-01-13 02:48:00,293.31,Digital Wallet,Fashion & Apparel,United States
+TXN_000521,CUST_0036,2024-09-06 20:13:00,216.38,Credit Card,Books & Media,UAE
+TXN_000522,CUST_0040,2024-02-01 20:07:00,107.7,UPI / Instant Transfer,Fashion & Apparel,India
+TXN_000523,CUST_0035,2024-07-14 02:17:00,186.63,Net Banking,Beauty & Personal Care,UAE
+TXN_000524,CUST_0148,2024-02-02 05:33:00,61.05,Credit Card,Books & Media,Singapore
+TXN_000525,CUST_0131,2024-07-08 00:06:00,108.1,Net Banking,Beauty & Personal Care,Australia
+TXN_000526,CUST_0110,2024-01-06 16:48:00,472.61,Debit Card,Electronics,Singapore
+TXN_000527,CUST_0005,2024-12-23 03:50:00,39.02,Credit Card,Books & Media,Australia
+TXN_000528,CUST_0002,2024-07-06 12:12:00,249.13,Credit Card,Home & Kitchen,India
+TXN_000529,CUST_0013,2024-07-11 13:09:00,69.87,Credit Card,Books & Media,Australia
+TXN_000530,CUST_0067,2024-02-24 00:05:00,146.44,Credit Card,Fashion & Apparel,United Kingdom
+TXN_000531,CUST_0047,2024-06-01 05:27:00,213.87,Credit Card,Home & Kitchen,Singapore
+TXN_000532,CUST_0072,2024-05-28 00:10:00,290.98,Net Banking,Home & Kitchen,India
+TXN_000533,CUST_0014,2024-07-06 15:37:00,73.32,Debit Card,Fashion & Apparel,UAE
+TXN_000534,CUST_0128,2024-04-19 04:22:00,129.6,Net Banking,Beauty & Personal Care,Singapore
+TXN_000535,CUST_0108,2024-05-09 10:16:00,106.74,Credit Card,Fashion & Apparel,UAE
+TXN_000536,CUST_0106,2024-12-28 05:01:00,225.45,Credit Card,Home & Kitchen,United States
+TXN_000537,CUST_0087,2024-01-11 22:52:00,177.08,Digital Wallet,Books & Media,United States
+TXN_000538,CUST_0145,2024-11-06 03:24:00,160.97,Digital Wallet,Home & Kitchen,Singapore
+TXN_000539,CUST_0072,2024-12-20 19:31:00,99.17,UPI / Instant Transfer,Sports & Outdoors,India
+TXN_000540,CUST_0138,2024-09-02 10:44:00,322.25,Credit Card,Fashion & Apparel,Singapore
+TXN_000541,CUST_0077,2024-10-20 13:09:00,442.47,UPI / Instant Transfer,Electronics,United States
+TXN_000542,CUST_0082,2024-07-06 00:13:00,187.61,UPI / Instant Transfer,Sports & Outdoors,Singapore
+TXN_000543,CUST_0137,2024-11-19 13:56:00,95.6,Net Banking,Home & Kitchen,Singapore
+TXN_000544,CUST_0094,2024-09-25 23:41:00,422.52,Net Banking,Home & Kitchen,United States
+TXN_000545,CUST_0098,2024-09-19 03:08:00,114.98,Net Banking,Books & Media,United States
+TXN_000546,CUST_0110,2024-05-17 01:31:00,242.11,UPI / Instant Transfer,Fashion & Apparel,India
+TXN_000547,CUST_0006,2024-10-29 15:20:00,31.71,UPI / Instant Transfer,Books & Media,Australia
+TXN_000548,CUST_0012,2024-08-22 09:17:00,214.05,Digital Wallet,Sports & Outdoors,United Kingdom
+TXN_000549,CUST_0010,2024-08-30 11:07:00,233.71,Credit Card,Fashion & Apparel,Germany
+TXN_000550,CUST_0111,2024-06-12 12:47:00,72.38,Debit Card,Home & Kitchen,UAE
+TXN_000551,CUST_0092,2024-11-14 00:55:00,124.39,Debit Card,Fashion & Apparel,Germany
+TXN_000552,CUST_0047,2024-05-15 07:30:00,205.54,Digital Wallet,Beauty & Personal Care,United Kingdom
+TXN_000553,CUST_0122,2024-06-22 04:18:00,174.53,Net Banking,Fashion & Apparel,Australia
+TXN_000554,CUST_0027,2024-09-12 12:28:00,275.09,Debit Card,Home & Kitchen,India
+TXN_000555,CUST_0092,2024-03-20 07:45:00,64.64,Net Banking,Fashion & Apparel,Australia
+TXN_000556,CUST_0034,2024-08-29 13:56:00,928.35,Net Banking,Electronics,Singapore
+TXN_000557,CUST_0089,2024-12-14 03:43:00,119.49,Debit Card,Home & Kitchen,Germany
+TXN_000558,CUST_0146,2024-04-06 07:11:00,85.9,Net Banking,Home & Kitchen,Australia
+TXN_000559,CUST_0009,2024-05-26 09:17:00,165.89,Debit Card,Beauty & Personal Care,Australia
+TXN_000560,CUST_0074,2024-11-23 18:56:00,135.35,Debit Card,Fashion & Apparel,India
+TXN_000561,CUST_0047,2024-03-17 09:44:00,934.05,Credit Card,Electronics,Australia
+TXN_000562,CUST_0131,2024-11-15 21:05:00,82.47,Debit Card,Beauty & Personal Care,United States
+TXN_000563,CUST_0049,2024-06-10 02:40:00,184.32,Debit Card,Sports & Outdoors,United Kingdom
+TXN_000564,CUST_0051,2024-04-28 22:54:00,189.67,Digital Wallet,Beauty & Personal Care,United States
+TXN_000565,CUST_0013,2024-11-22 08:25:00,134.11,Digital Wallet,Books & Media,India
+TXN_000566,CUST_0017,2024-12-07 09:17:00,42.37,UPI / Instant Transfer,Books & Media,Australia
+TXN_000567,CUST_0062,2024-06-08 15:37:00,1169.48,Credit Card,Electronics,United States
+TXN_000568,CUST_0035,2024-04-16 12:41:00,229.83,UPI / Instant Transfer,Beauty & Personal Care,United States
+TXN_000569,CUST_0037,2024-06-10 20:15:00,183.31,UPI / Instant Transfer,Electronics,United Kingdom
+TXN_000570,CUST_0032,2024-09-30 07:15:00,968.87,UPI / Instant Transfer,Electronics,UAE
+TXN_000571,CUST_0047,2024-03-19 20:10:00,67.08,Debit Card,Home & Kitchen,Singapore
+TXN_000572,CUST_0032,2024-11-30 16:44:00,432.36,Credit Card,Home & Kitchen,Singapore
+TXN_000573,CUST_0037,2024-01-21 22:32:00,173.15,Digital Wallet,Sports & Outdoors,United States
+TXN_000574,CUST_0120,2024-07-03 15:13:00,182.76,Net Banking,Beauty & Personal Care,UAE
+TXN_000575,CUST_0053,2024-12-05 16:31:00,169.52,Net Banking,Beauty & Personal Care,India
+TXN_000576,CUST_0150,2024-10-08 21:21:00,417.82,UPI / Instant Transfer,Home & Kitchen,United Kingdom
+TXN_000577,CUST_0066,2024-06-10 01:26:00,743.16,Net Banking,Electronics,Australia
+TXN_000578,CUST_0126,2024-07-05 06:09:00,179.73,UPI / Instant Transfer,Books & Media,India
+TXN_000579,CUST_0041,2024-07-23 02:56:00,421.74,Net Banking,Home & Kitchen,United Kingdom
+TXN_000580,CUST_0019,2024-05-03 06:26:00,34.72,Debit Card,Sports & Outdoors,India
+TXN_000581,CUST_0003,2024-01-02 19:13:00,31.19,Digital Wallet,Fashion & Apparel,United States
+TXN_000582,CUST_0025,2024-07-15 18:03:00,188.2,Debit Card,Fashion & Apparel,UAE
+TXN_000583,CUST_0035,2024-02-04 16:24:00,98.4,Digital Wallet,Home & Kitchen,United Kingdom
+TXN_000584,CUST_0126,2024-07-15 14:24:00,280.86,Net Banking,Fashion & Apparel,Australia
+TXN_000585,CUST_0127,2024-06-27 15:23:00,139.3,Debit Card,Sports & Outdoors,United States
+TXN_000586,CUST_0060,2024-04-09 01:09:00,140.18,Credit Card,Sports & Outdoors,Singapore
+TXN_000587,CUST_0018,2024-10-03 13:55:00,68.38,Credit Card,Beauty & Personal Care,Australia
+TXN_000588,CUST_0029,2024-04-06 13:59:00,394.81,Debit Card,Electronics,Singapore
+TXN_000589,CUST_0045,2024-08-06 17:03:00,193.74,Credit Card,Sports & Outdoors,India
+TXN_000590,CUST_0033,2024-03-19 03:14:00,240.56,Net Banking,Sports & Outdoors,UAE
+TXN_000591,CUST_0139,2024-12-11 14:04:00,289.04,Digital Wallet,Electronics,Singapore
+TXN_000592,CUST_0027,2024-03-14 11:03:00,1051.32,Digital Wallet,Electronics,United Kingdom
+TXN_000593,CUST_0124,2024-05-18 07:05:00,46.88,Debit Card,Beauty & Personal Care,UAE
+TXN_000594,CUST_0005,2024-09-23 12:28:00,41.84,Debit Card,Sports & Outdoors,Germany
+TXN_000595,CUST_0026,2024-09-28 16:10:00,364.92,Credit Card,Home & Kitchen,Singapore
+TXN_000596,CUST_0022,2024-06-01 21:22:00,205.46,Digital Wallet,Sports & Outdoors,Germany
+TXN_000597,CUST_0079,2024-05-23 03:11:00,105.75,Net Banking,Books & Media,United Kingdom
+TXN_000598,CUST_0009,2024-08-07 16:46:00,875.11,Digital Wallet,Electronics,UAE
+TXN_000599,CUST_0142,2024-03-11 20:10:00,105.68,Net Banking,Books & Media,United Kingdom
+TXN_000600,CUST_0134,2024-08-01 03:54:00,369.55,Credit Card,Home & Kitchen,Germany
+TXN_000601,CUST_0109,2024-01-06 02:52:00,130.49,Net Banking,Fashion & Apparel,Germany
+TXN_000602,CUST_0029,2024-10-30 22:56:00,145.26,Credit Card,Sports & Outdoors,UAE
+TXN_000603,CUST_0058,2024-08-04 23:25:00,98.35,Net Banking,Sports & Outdoors,Germany
+TXN_000604,CUST_0081,2024-05-14 04:38:00,544.8,Debit Card,Electronics,Singapore
+TXN_000605,CUST_0144,2024-10-29 22:20:00,83.91,Credit Card,Home & Kitchen,UAE
+TXN_000606,CUST_0044,2024-12-23 01:49:00,713.15,Net Banking,Electronics,UAE
+TXN_000607,CUST_0089,2024-02-19 03:12:00,828.75,Digital Wallet,Electronics,Singapore
+TXN_000608,CUST_0096,2024-03-25 10:49:00,239.19,Credit Card,Books & Media,UAE
+TXN_000609,CUST_0124,2024-10-03 18:46:00,723.82,Digital Wallet,Electronics,Australia
+TXN_000610,CUST_0135,2024-08-04 12:21:00,401.64,Digital Wallet,Home & Kitchen,Australia
+TXN_000611,CUST_0070,2024-07-25 17:08:00,180.12,Digital Wallet,Sports & Outdoors,Germany
+TXN_000612,CUST_0141,2024-09-11 23:35:00,211.2,Net Banking,Beauty & Personal Care,United Kingdom
+TXN_000613,CUST_0141,2024-12-23 07:12:00,926.37,UPI / Instant Transfer,Electronics,Germany
+TXN_000614,CUST_0122,2024-11-11 23:02:00,248.74,Net Banking,Sports & Outdoors,Germany
+TXN_000615,CUST_0141,2024-01-28 11:56:00,180.41,Net Banking,Sports & Outdoors,India
+TXN_000616,CUST_0028,2024-02-29 21:09:00,265.68,Net Banking,Home & Kitchen,United States
+TXN_000617,CUST_0122,2024-01-07 21:24:00,230.15,Debit Card,Sports & Outdoors,United States
+TXN_000618,CUST_0068,2024-03-22 17:24:00,114.64,Net Banking,Fashion & Apparel,United Kingdom
+TXN_000619,CUST_0029,2024-07-13 18:38:00,1073.27,UPI / Instant Transfer,Electronics,India
+TXN_000620,CUST_0063,2024-06-01 03:47:00,98.79,Digital Wallet,Fashion & Apparel,United States
+TXN_000621,CUST_0069,2024-07-06 10:53:00,1029.32,Credit Card,Electronics,Singapore
+TXN_000622,CUST_0083,2024-08-19 03:42:00,1135.84,Digital Wallet,Electronics,UAE
+TXN_000623,CUST_0132,2024-09-20 20:54:00,125.42,Net Banking,Books & Media,Singapore
+TXN_000624,CUST_0103,2024-02-15 15:00:00,123.75,UPI / Instant Transfer,Books & Media,Australia
+TXN_000625,CUST_0020,2024-11-16 10:41:00,266.04,Net Banking,Fashion & Apparel,United States
+TXN_000626,CUST_0007,2024-03-14 05:45:00,221.9,Net Banking,Beauty & Personal Care,United Kingdom
+TXN_000627,CUST_0029,2024-08-15 13:43:00,240.7,Net Banking,Beauty & Personal Care,India
+TXN_000628,CUST_0140,2024-06-14 03:14:00,60.77,Net Banking,Beauty & Personal Care,United States
+TXN_000629,CUST_0088,2024-09-25 02:45:00,237.43,Digital Wallet,Books & Media,Germany
+TXN_000630,CUST_0007,2024-09-15 02:41:00,50.12,Credit Card,Fashion & Apparel,United States
+TXN_000631,CUST_0135,2024-05-06 00:50:00,443.08,Net Banking,Electronics,Australia
+TXN_000632,CUST_0062,2024-06-02 16:05:00,1034.04,Net Banking,Electronics,United Kingdom
+TXN_000633,CUST_0145,2024-09-27 00:03:00,442.91,UPI / Instant Transfer,Home & Kitchen,United Kingdom
+TXN_000634,CUST_0137,2024-07-12 18:08:00,91.53,Credit Card,Sports & Outdoors,United Kingdom
+TXN_000635,CUST_0082,2024-05-16 12:28:00,226.38,Digital Wallet,Beauty & Personal Care,Germany
+TXN_000636,CUST_0070,2024-01-06 01:11:00,94.21,Credit Card,Sports & Outdoors,UAE
+TXN_000637,CUST_0125,2024-07-09 19:33:00,58.42,Credit Card,Books & Media,United Kingdom
+TXN_000638,CUST_0089,2024-10-19 11:46:00,680.4,Credit Card,Electronics,UAE
+TXN_000639,CUST_0003,2024-04-26 20:34:00,55.3,UPI / Instant Transfer,Beauty & Personal Care,United States
+TXN_000640,CUST_0036,2024-01-05 10:06:00,1014.58,Digital Wallet,Electronics,United Kingdom
+TXN_000641,CUST_0101,2024-07-27 19:00:00,55.38,Net Banking,Books & Media,UAE
+TXN_000642,CUST_0041,2024-06-23 08:49:00,852.07,Digital Wallet,Electronics,United Kingdom
+TXN_000643,CUST_0117,2024-06-09 17:22:00,224.06,Net Banking,Sports & Outdoors,UAE
+TXN_000644,CUST_0073,2024-08-20 20:51:00,162.99,UPI / Instant Transfer,Beauty & Personal Care,United Kingdom
+TXN_000645,CUST_0024,2024-09-10 22:14:00,221.21,Digital Wallet,Home & Kitchen,Germany
+TXN_000646,CUST_0097,2024-12-17 23:35:00,294.73,Credit Card,Fashion & Apparel,United States
+TXN_000647,CUST_0052,2024-07-13 00:35:00,38.04,Credit Card,Sports & Outdoors,Germany
+TXN_000648,CUST_0146,2024-11-30 16:28:00,163.93,Digital Wallet,Electronics,UAE
+TXN_000649,CUST_0120,2024-01-04 01:55:00,30.16,Credit Card,Fashion & Apparel,United Kingdom
+TXN_000650,CUST_0136,2024-10-12 21:54:00,119.57,Debit Card,Beauty & Personal Care,United States
+TXN_000651,CUST_0019,2024-01-20 04:44:00,630.97,Digital Wallet,Electronics,Germany
+TXN_000652,CUST_0011,2024-04-11 10:06:00,449.8,UPI / Instant Transfer,Electronics,Singapore
+TXN_000653,CUST_0056,2024-08-22 13:44:00,253.76,Debit Card,Fashion & Apparel,Australia
+TXN_000654,CUST_0013,2024-11-12 16:30:00,148.51,Net Banking,Books & Media,India
+TXN_000655,CUST_0124,2024-01-06 07:49:00,153.31,Digital Wallet,Sports & Outdoors,Australia
+TXN_000656,CUST_0097,2024-05-05 21:11:00,200.97,Digital Wallet,Beauty & Personal Care,Australia
+TXN_000657,CUST_0116,2024-09-19 13:22:00,329.08,Credit Card,Fashion & Apparel,United Kingdom
+TXN_000658,CUST_0117,2024-04-05 04:41:00,124.34,Credit Card,Sports & Outdoors,United States
+TXN_000659,CUST_0027,2024-12-04 16:10:00,68.4,Debit Card,Beauty & Personal Care,United Kingdom
+TXN_000660,CUST_0054,2024-05-17 15:38:00,75.13,Debit Card,Books & Media,Australia
+TXN_000661,CUST_0147,2024-05-12 21:09:00,635.2,UPI / Instant Transfer,Electronics,Singapore
+TXN_000662,CUST_0130,2024-03-02 17:59:00,242.0,Debit Card,Sports & Outdoors,Australia
+TXN_000663,CUST_0048,2024-06-19 00:20:00,29.57,Net Banking,Beauty & Personal Care,Australia
+TXN_000664,CUST_0083,2024-12-15 06:26:00,107.6,UPI / Instant Transfer,Books & Media,India
+TXN_000665,CUST_0047,2024-03-25 23:50:00,209.69,UPI / Instant Transfer,Fashion & Apparel,India
+TXN_000666,CUST_0131,2024-02-02 12:47:00,69.69,Credit Card,Home & Kitchen,United Kingdom
+TXN_000667,CUST_0127,2024-02-12 22:16:00,694.52,Digital Wallet,Electronics,UAE
+TXN_000668,CUST_0121,2024-06-04 13:05:00,203.05,Net Banking,Books & Media,Germany
+TXN_000669,CUST_0091,2024-04-27 21:39:00,312.5,Net Banking,Electronics,United States
+TXN_000670,CUST_0034,2024-07-08 02:00:00,137.35,Debit Card,Beauty & Personal Care,Australia
+TXN_000671,CUST_0127,2024-03-19 11:23:00,708.61,Net Banking,Electronics,United Kingdom
+TXN_000672,CUST_0116,2024-02-18 23:46:00,211.17,Credit Card,Fashion & Apparel,UAE
+TXN_000673,CUST_0118,2024-10-02 06:48:00,20.05,Debit Card,Beauty & Personal Care,UAE
+TXN_000674,CUST_0004,2024-10-27 18:46:00,780.09,Net Banking,Electronics,Australia
+TXN_000675,CUST_0150,2024-08-18 14:59:00,241.44,Net Banking,Books & Media,Australia
+TXN_000676,CUST_0005,2024-10-29 20:41:00,84.14,Debit Card,Beauty & Personal Care,India
+TXN_000677,CUST_0068,2024-01-30 03:14:00,20.63,UPI / Instant Transfer,Books & Media,India
+TXN_000678,CUST_0080,2024-03-31 15:13:00,101.63,UPI / Instant Transfer,Books & Media,Australia
+TXN_000679,CUST_0108,2024-10-29 13:52:00,235.97,UPI / Instant Transfer,Home & Kitchen,UAE
+TXN_000680,CUST_0072,2024-09-28 16:23:00,598.02,Debit Card,Electronics,Australia
+TXN_000681,CUST_0068,2024-08-14 09:18:00,196.58,Credit Card,Home & Kitchen,Australia
+TXN_000682,CUST_0065,2024-01-01 15:28:00,711.43,Credit Card,Electronics,Germany
+TXN_000683,CUST_0011,2024-02-28 11:59:00,60.44,Debit Card,Fashion & Apparel,United Kingdom
+TXN_000684,CUST_0069,2024-02-19 19:04:00,89.68,UPI / Instant Transfer,Fashion & Apparel,India
+TXN_000685,CUST_0082,2024-04-21 07:24:00,191.9,UPI / Instant Transfer,Beauty & Personal Care,Singapore
+TXN_000686,CUST_0113,2024-10-07 12:46:00,69.19,Net Banking,Beauty & Personal Care,United Kingdom
+TXN_000687,CUST_0145,2024-04-29 14:33:00,32.09,Digital Wallet,Beauty & Personal Care,India
+TXN_000688,CUST_0099,2024-11-25 22:06:00,136.74,Net Banking,Books & Media,United States
+TXN_000689,CUST_0086,2024-07-05 09:31:00,173.64,Digital Wallet,Beauty & Personal Care,United Kingdom
+TXN_000690,CUST_0072,2024-11-27 10:14:00,34.16,Net Banking,Home & Kitchen,Singapore
+TXN_000691,CUST_0138,2024-07-25 16:13:00,61.99,Net Banking,Home & Kitchen,Australia
+TXN_000692,CUST_0033,2024-07-14 10:05:00,56.61,Debit Card,Books & Media,UAE
+TXN_000693,CUST_0086,2024-08-30 01:30:00,186.47,UPI / Instant Transfer,Sports & Outdoors,India
+TXN_000694,CUST_0023,2024-04-10 04:20:00,47.25,Credit Card,Beauty & Personal Care,Germany
+TXN_000695,CUST_0125,2024-11-17 14:52:00,300.34,Digital Wallet,Home & Kitchen,United States
+TXN_000696,CUST_0037,2024-04-15 01:21:00,172.2,Digital Wallet,Beauty & Personal Care,United Kingdom
+TXN_000697,CUST_0070,2024-10-31 08:15:00,209.33,Credit Card,Sports & Outdoors,Singapore
+TXN_000698,CUST_0037,2024-05-31 20:52:00,130.64,Debit Card,Fashion & Apparel,India
+TXN_000699,CUST_0111,2024-01-13 01:04:00,133.15,Digital Wallet,Sports & Outdoors,Australia
+TXN_000700,CUST_0053,2024-01-08 09:20:00,208.3,Net Banking,Fashion & Apparel,United Kingdom
+TXN_000701,CUST_0020,2024-09-06 23:20:00,65.16,Credit Card,Books & Media,Singapore
+TXN_000702,CUST_0139,2024-01-27 23:58:00,48.92,UPI / Instant Transfer,Sports & Outdoors,UAE
+TXN_000703,CUST_0072,2024-02-13 12:36:00,210.52,Credit Card,Books & Media,United States
+TXN_000704,CUST_0103,2024-04-21 03:38:00,265.16,Credit Card,Electronics,Singapore
+TXN_000705,CUST_0004,2024-11-17 14:58:00,148.47,Net Banking,Beauty & Personal Care,Australia
+TXN_000706,CUST_0043,2024-08-08 04:10:00,45.72,Debit Card,Home & Kitchen,Germany
+TXN_000707,CUST_0022,2024-11-19 16:33:00,88.64,UPI / Instant Transfer,Books & Media,United Kingdom
+TXN_000708,CUST_0104,2024-05-22 04:04:00,402.13,Debit Card,Home & Kitchen,United Kingdom
+TXN_000709,CUST_0087,2024-04-10 18:46:00,136.83,Net Banking,Beauty & Personal Care,United States
+TXN_000710,CUST_0035,2024-02-28 12:57:00,79.17,Digital Wallet,Beauty & Personal Care,UAE
+TXN_000711,CUST_0078,2024-04-05 06:09:00,439.83,UPI / Instant Transfer,Home & Kitchen,Singapore
+TXN_000712,CUST_0136,2024-11-19 05:17:00,623.02,Digital Wallet,Electronics,India
+TXN_000713,CUST_0001,2024-03-31 17:52:00,234.13,Digital Wallet,Fashion & Apparel,United Kingdom
+TXN_000714,CUST_0122,2024-07-27 00:01:00,161.26,UPI / Instant Transfer,Sports & Outdoors,UAE
+TXN_000715,CUST_0050,2024-10-07 21:19:00,331.28,Credit Card,Home & Kitchen,United States
+TXN_000716,CUST_0100,2024-10-12 14:56:00,42.27,Net Banking,Fashion & Apparel,United Kingdom
+TXN_000717,CUST_0144,2024-07-07 14:57:00,445.45,Credit Card,Home & Kitchen,Australia
+TXN_000718,CUST_0100,2024-08-10 13:39:00,157.35,Debit Card,Sports & Outdoors,Australia
+TXN_000719,CUST_0086,2024-09-03 14:56:00,163.0,Net Banking,Beauty & Personal Care,UAE
+TXN_000720,CUST_0072,2024-05-23 02:26:00,79.68,Credit Card,Beauty & Personal Care,Australia
+TXN_000721,CUST_0061,2024-06-07 06:49:00,66.46,Digital Wallet,Sports & Outdoors,United States
+TXN_000722,CUST_0006,2024-06-15 11:14:00,213.93,Digital Wallet,Sports & Outdoors,Singapore
+TXN_000723,CUST_0096,2024-01-14 03:54:00,71.89,Digital Wallet,Books & Media,India
+TXN_000724,CUST_0038,2024-05-27 03:24:00,257.34,Net Banking,Fashion & Apparel,India
+TXN_000725,CUST_0100,2024-03-13 10:39:00,147.99,Digital Wallet,Home & Kitchen,United Kingdom
+TXN_000726,CUST_0103,2024-03-06 05:18:00,44.29,Digital Wallet,Sports & Outdoors,United Kingdom
+TXN_000727,CUST_0130,2024-02-12 12:40:00,249.95,Debit Card,Home & Kitchen,UAE
+TXN_000728,CUST_0139,2024-08-25 23:32:00,160.21,UPI / Instant Transfer,Home & Kitchen,Singapore
+TXN_000729,CUST_0129,2024-07-14 09:04:00,180.58,Net Banking,Sports & Outdoors,UAE
+TXN_000730,CUST_0141,2024-02-17 01:36:00,89.34,Digital Wallet,Home & Kitchen,UAE
+TXN_000731,CUST_0047,2024-06-23 05:12:00,62.99,UPI / Instant Transfer,Beauty & Personal Care,United States
+TXN_000732,CUST_0065,2024-03-31 12:54:00,210.17,Digital Wallet,Home & Kitchen,India
+TXN_000733,CUST_0149,2024-04-17 21:27:00,34.86,Debit Card,Beauty & Personal Care,Australia
+TXN_000734,CUST_0133,2024-11-28 12:03:00,136.09,Digital Wallet,Sports & Outdoors,India
+TXN_000735,CUST_0042,2024-10-10 07:42:00,263.34,Debit Card,Fashion & Apparel,Singapore
+TXN_000736,CUST_0051,2024-08-28 02:58:00,249.62,UPI / Instant Transfer,Sports & Outdoors,UAE
+TXN_000737,CUST_0118,2024-03-28 03:44:00,54.73,Credit Card,Books & Media,Singapore
+TXN_000738,CUST_0057,2024-06-03 03:47:00,335.54,UPI / Instant Transfer,Fashion & Apparel,UAE
+TXN_000739,CUST_0137,2024-08-31 07:52:00,63.02,Net Banking,Fashion & Apparel,UAE
+TXN_000740,CUST_0051,2024-06-28 17:10:00,365.15,Digital Wallet,Home & Kitchen,Singapore
+TXN_000741,CUST_0098,2024-02-15 19:29:00,188.01,Net Banking,Sports & Outdoors,Germany
+TXN_000742,CUST_0069,2024-01-03 16:34:00,85.24,Digital Wallet,Books & Media,Singapore
+TXN_000743,CUST_0138,2024-11-21 18:20:00,159.43,Debit Card,Books & Media,Australia
+TXN_000744,CUST_0103,2024-05-19 16:30:00,90.14,Net Banking,Beauty & Personal Care,UAE
+TXN_000745,CUST_0132,2024-02-08 20:58:00,326.02,UPI / Instant Transfer,Home & Kitchen,Singapore
+TXN_000746,CUST_0013,2024-02-29 15:02:00,94.66,UPI / Instant Transfer,Fashion & Apparel,Germany
+TXN_000747,CUST_0029,2024-01-09 10:33:00,126.37,UPI / Instant Transfer,Books & Media,Germany
+TXN_000748,CUST_0042,2024-02-20 03:53:00,172.47,Debit Card,Books & Media,Germany
+TXN_000749,CUST_0023,2024-06-20 00:32:00,52.06,Net Banking,Sports & Outdoors,Australia
+TXN_000750,CUST_0095,2024-08-21 13:15:00,1064.77,Digital Wallet,Electronics,United States
+TXN_000751,CUST_0045,2024-08-22 02:26:00,83.53,Credit Card,Sports & Outdoors,Germany
+TXN_000752,CUST_0099,2024-12-30 13:09:00,720.11,Credit Card,Electronics,Singapore
+TXN_000753,CUST_0136,2024-03-03 15:56:00,18.18,Digital Wallet,Beauty & Personal Care,India
+TXN_000754,CUST_0040,2024-09-21 14:42:00,189.78,UPI / Instant Transfer,Books & Media,UAE
+TXN_000755,CUST_0036,2024-04-29 15:25:00,87.5,Debit Card,Beauty & Personal Care,United Kingdom
+TXN_000756,CUST_0018,2024-06-26 02:35:00,80.96,UPI / Instant Transfer,Beauty & Personal Care,Germany
+TXN_000757,CUST_0122,2024-12-23 05:42:00,48.96,Debit Card,Home & Kitchen,United Kingdom
+TXN_000758,CUST_0150,2024-01-25 08:13:00,220.72,Debit Card,Home & Kitchen,India
+TXN_000759,CUST_0134,2024-11-04 03:59:00,184.41,UPI / Instant Transfer,Beauty & Personal Care,United Kingdom
+TXN_000760,CUST_0052,2024-02-08 01:37:00,237.47,UPI / Instant Transfer,Fashion & Apparel,Singapore
+TXN_000761,CUST_0144,2024-05-07 11:05:00,151.92,UPI / Instant Transfer,Books & Media,United Kingdom
+TXN_000762,CUST_0020,2024-08-16 16:47:00,180.9,Net Banking,Beauty & Personal Care,Australia
+TXN_000763,CUST_0052,2024-03-31 02:07:00,75.53,Net Banking,Beauty & Personal Care,Australia
+TXN_000764,CUST_0029,2024-04-13 20:47:00,372.77,Credit Card,Home & Kitchen,United Kingdom
+TXN_000765,CUST_0134,2024-09-04 08:56:00,187.5,UPI / Instant Transfer,Fashion & Apparel,United States
+TXN_000766,CUST_0031,2024-08-04 20:30:00,159.58,Net Banking,Electronics,India
+TXN_000767,CUST_0007,2024-05-09 05:29:00,232.4,Net Banking,Books & Media,United States
+TXN_000768,CUST_0038,2024-09-06 05:37:00,439.41,UPI / Instant Transfer,Home & Kitchen,UAE
+TXN_000769,CUST_0001,2024-02-23 00:21:00,81.84,Debit Card,Home & Kitchen,Singapore
+TXN_000770,CUST_0137,2024-10-07 17:21:00,100.12,Debit Card,Beauty & Personal Care,Germany
+TXN_000771,CUST_0028,2024-04-11 02:10:00,198.65,Digital Wallet,Fashion & Apparel,Australia
+TXN_000772,CUST_0078,2024-12-06 21:43:00,92.75,Credit Card,Fashion & Apparel,India
+TXN_000773,CUST_0045,2024-08-31 03:55:00,140.74,Digital Wallet,Beauty & Personal Care,India
+TXN_000774,CUST_0045,2024-06-11 22:08:00,194.5,Debit Card,Books & Media,United Kingdom
+TXN_000775,CUST_0042,2024-10-10 05:13:00,252.8,Net Banking,Fashion & Apparel,India
+TXN_000776,CUST_0127,2024-07-17 07:19:00,236.27,Digital Wallet,Beauty & Personal Care,India
+TXN_000777,CUST_0043,2024-04-09 01:28:00,29.3,UPI / Instant Transfer,Sports & Outdoors,Singapore
+TXN_000778,CUST_0073,2024-12-13 01:47:00,192.13,UPI / Instant Transfer,Home & Kitchen,United States
+TXN_000779,CUST_0137,2024-09-10 15:42:00,361.56,Digital Wallet,Home & Kitchen,India
+TXN_000780,CUST_0051,2024-09-08 18:50:00,245.8,Debit Card,Beauty & Personal Care,Singapore
+TXN_000781,CUST_0097,2024-07-21 18:49:00,95.52,UPI / Instant Transfer,Fashion & Apparel,Singapore
+TXN_000782,CUST_0121,2024-01-22 12:32:00,459.41,Digital Wallet,Electronics,Australia
+TXN_000783,CUST_0024,2024-03-11 11:50:00,549.85,Digital Wallet,Electronics,United Kingdom
+TXN_000784,CUST_0126,2024-09-10 06:12:00,157.39,Credit Card,Beauty & Personal Care,India
+TXN_000785,CUST_0136,2024-10-10 20:37:00,180.98,Net Banking,Beauty & Personal Care,Australia
+TXN_000786,CUST_0080,2024-03-27 09:32:00,305.73,Net Banking,Home & Kitchen,United Kingdom
+TXN_000787,CUST_0095,2024-08-19 22:34:00,508.64,Credit Card,Electronics,United Kingdom
+TXN_000788,CUST_0025,2024-11-04 14:59:00,1012.59,Digital Wallet,Electronics,United Kingdom
+TXN_000789,CUST_0045,2024-10-29 05:25:00,172.45,Net Banking,Books & Media,United Kingdom
+TXN_000790,CUST_0142,2024-08-29 19:52:00,435.57,UPI / Instant Transfer,Electronics,UAE
+TXN_000791,CUST_0102,2024-04-17 00:05:00,51.82,Digital Wallet,Sports & Outdoors,Germany
+TXN_000792,CUST_0016,2024-01-13 12:30:00,308.46,Net Banking,Fashion & Apparel,Germany
+TXN_000793,CUST_0006,2024-07-09 22:21:00,182.08,Debit Card,Sports & Outdoors,United States
+TXN_000794,CUST_0067,2024-05-03 02:37:00,24.65,Credit Card,Sports & Outdoors,Germany
+TXN_000795,CUST_0147,2024-06-01 09:12:00,210.32,Digital Wallet,Sports & Outdoors,Australia
+TXN_000796,CUST_0048,2024-07-07 14:37:00,84.68,Credit Card,Beauty & Personal Care,United States
+TXN_000797,CUST_0075,2024-10-07 23:39:00,130.58,UPI / Instant Transfer,Books & Media,Germany
+TXN_000798,CUST_0064,2024-11-21 11:51:00,1068.8,Credit Card,Electronics,India
+TXN_000799,CUST_0148,2024-08-10 03:50:00,47.68,Debit Card,Fashion & Apparel,Singapore
+TXN_000800,CUST_0122,2024-09-18 08:19:00,131.19,Credit Card,Sports & Outdoors,Singapore
+TXN_000801,CUST_0067,2024-07-31 20:14:00,216.8,Digital Wallet,Books & Media,UAE
+TXN_000802,CUST_0009,2024-03-15 13:06:00,201.46,UPI / Instant Transfer,Books & Media,Singapore
+TXN_000803,CUST_0007,2024-05-31 01:02:00,172.71,Debit Card,Fashion & Apparel,United Kingdom
+TXN_000804,CUST_0025,2024-03-06 23:05:00,123.65,Debit Card,Books & Media,India
+TXN_000805,CUST_0086,2024-12-09 02:11:00,735.74,Debit Card,Electronics,UAE
+TXN_000806,CUST_0127,2024-03-29 21:55:00,41.59,Debit Card,Beauty & Personal Care,United States
+TXN_000807,CUST_0100,2024-10-13 12:08:00,314.52,UPI / Instant Transfer,Home & Kitchen,Singapore
+TXN_000808,CUST_0095,2024-09-09 15:33:00,268.97,UPI / Instant Transfer,Fashion & Apparel,India
+TXN_000809,CUST_0127,2024-06-19 02:55:00,31.97,UPI / Instant Transfer,Books & Media,Australia
+TXN_000810,CUST_0141,2024-01-02 17:51:00,142.95,Digital Wallet,Sports & Outdoors,Singapore
+TXN_000811,CUST_0100,2024-04-22 14:29:00,33.71,Digital Wallet,Beauty & Personal Care,United Kingdom
+TXN_000812,CUST_0110,2024-10-14 19:38:00,65.98,Credit Card,Fashion & Apparel,Singapore
+TXN_000813,CUST_0131,2024-05-05 23:54:00,202.93,Credit Card,Home & Kitchen,United Kingdom
+TXN_000814,CUST_0128,2024-07-23 07:56:00,178.22,UPI / Instant Transfer,Books & Media,Australia
+TXN_000815,CUST_0013,2024-11-30 17:44:00,376.66,UPI / Instant Transfer,Electronics,UAE
+TXN_000816,CUST_0125,2024-04-03 17:46:00,42.67,UPI / Instant Transfer,Books & Media,United States
+TXN_000817,CUST_0133,2024-08-17 23:41:00,82.42,Debit Card,Books & Media,UAE
+TXN_000818,CUST_0064,2024-10-27 04:24:00,45.45,Credit Card,Fashion & Apparel,Germany
+TXN_000819,CUST_0142,2024-01-20 17:05:00,35.05,UPI / Instant Transfer,Sports & Outdoors,UAE
+TXN_000820,CUST_0136,2024-02-18 13:45:00,121.62,Net Banking,Electronics,India
+TXN_000821,CUST_0009,2024-03-02 02:03:00,69.12,UPI / Instant Transfer,Fashion & Apparel,India
+TXN_000822,CUST_0129,2024-01-14 23:00:00,110.97,Digital Wallet,Fashion & Apparel,Australia
+TXN_000823,CUST_0116,2024-03-09 11:44:00,424.15,UPI / Instant Transfer,Electronics,Germany
+TXN_000824,CUST_0015,2024-10-09 08:45:00,418.39,UPI / Instant Transfer,Home & Kitchen,India
+TXN_000825,CUST_0042,2024-10-16 01:45:00,124.75,Digital Wallet,Sports & Outdoors,UAE
+TXN_000826,CUST_0098,2024-06-08 20:42:00,262.13,Net Banking,Fashion & Apparel,UAE
+TXN_000827,CUST_0034,2024-10-25 07:25:00,105.37,Net Banking,Sports & Outdoors,India
+TXN_000828,CUST_0045,2024-03-15 11:53:00,716.45,Digital Wallet,Electronics,United Kingdom
+TXN_000829,CUST_0118,2024-07-15 00:32:00,121.74,Net Banking,Beauty & Personal Care,UAE
+TXN_000830,CUST_0089,2024-09-15 03:45:00,131.37,Credit Card,Sports & Outdoors,Australia
+TXN_000831,CUST_0072,2024-08-02 14:30:00,34.59,Net Banking,Beauty & Personal Care,Germany
+TXN_000832,CUST_0090,2024-04-02 23:06:00,152.63,UPI / Instant Transfer,Home & Kitchen,UAE
+TXN_000833,CUST_0017,2024-10-27 07:47:00,60.72,Net Banking,Beauty & Personal Care,Australia
+TXN_000834,CUST_0097,2024-03-19 21:16:00,165.88,Debit Card,Fashion & Apparel,Singapore
+TXN_000835,CUST_0096,2024-09-15 03:46:00,43.26,Net Banking,Beauty & Personal Care,UAE
+TXN_000836,CUST_0104,2024-11-20 23:21:00,171.61,Debit Card,Beauty & Personal Care,Australia
+TXN_000837,CUST_0133,2024-12-02 13:26:00,84.38,Credit Card,Electronics,Australia
+TXN_000838,CUST_0147,2024-12-21 17:48:00,451.1,Credit Card,Electronics,UAE
+TXN_000839,CUST_0118,2024-10-27 00:24:00,120.47,Credit Card,Sports & Outdoors,United Kingdom
+TXN_000840,CUST_0099,2024-12-18 21:46:00,205.12,Credit Card,Home & Kitchen,Singapore
+TXN_000841,CUST_0039,2024-06-05 23:42:00,193.64,Net Banking,Sports & Outdoors,Australia
+TXN_000842,CUST_0127,2024-06-08 17:59:00,196.92,Debit Card,Beauty & Personal Care,India
+TXN_000843,CUST_0052,2024-04-14 08:41:00,201.33,Debit Card,Books & Media,United States
+TXN_000844,CUST_0010,2024-04-30 09:32:00,41.24,Debit Card,Beauty & Personal Care,Singapore
+TXN_000845,CUST_0066,2024-01-22 19:46:00,126.49,UPI / Instant Transfer,Sports & Outdoors,Australia
+TXN_000846,CUST_0105,2024-08-16 15:37:00,69.72,Credit Card,Sports & Outdoors,Australia
+TXN_000847,CUST_0041,2024-09-24 05:45:00,283.62,Credit Card,Home & Kitchen,India
+TXN_000848,CUST_0129,2024-12-29 10:28:00,140.38,Digital Wallet,Fashion & Apparel,Germany
+TXN_000849,CUST_0055,2024-12-08 17:40:00,165.7,Net Banking,Books & Media,UAE
+TXN_000850,CUST_0067,2024-05-29 08:12:00,514.31,Credit Card,Electronics,United States
+TXN_000851,CUST_0101,2024-09-29 03:08:00,106.77,UPI / Instant Transfer,Fashion & Apparel,Australia
+TXN_000852,CUST_0111,2024-07-28 01:46:00,246.84,Net Banking,Beauty & Personal Care,UAE
+TXN_000853,CUST_0100,2024-08-09 02:42:00,460.35,Net Banking,Electronics,Australia
+TXN_000854,CUST_0134,2024-07-08 08:09:00,119.56,UPI / Instant Transfer,Sports & Outdoors,United Kingdom
+TXN_000855,CUST_0081,2024-02-02 05:16:00,178.27,Credit Card,Fashion & Apparel,Australia
+TXN_000856,CUST_0057,2024-10-21 20:24:00,44.77,Credit Card,Fashion & Apparel,Germany
+TXN_000857,CUST_0057,2024-01-12 10:51:00,61.49,Debit Card,Books & Media,Australia
+TXN_000858,CUST_0021,2024-11-13 12:20:00,775.94,Digital Wallet,Electronics,Australia
+TXN_000859,CUST_0140,2024-10-01 13:12:00,273.34,Net Banking,Fashion & Apparel,India
+TXN_000860,CUST_0101,2024-12-02 21:37:00,85.72,UPI / Instant Transfer,Electronics,Germany
+TXN_000861,CUST_0149,2024-03-07 19:21:00,247.79,Credit Card,Books & Media,Singapore
+TXN_000862,CUST_0017,2024-01-04 13:49:00,107.61,Debit Card,Sports & Outdoors,Singapore
+TXN_000863,CUST_0089,2024-03-13 11:43:00,663.94,UPI / Instant Transfer,Electronics,United Kingdom
+TXN_000864,CUST_0049,2024-12-13 14:13:00,222.08,UPI / Instant Transfer,Books & Media,India
+TXN_000865,CUST_0029,2024-01-07 15:04:00,185.61,Debit Card,Beauty & Personal Care,Singapore
+TXN_000866,CUST_0147,2024-01-04 15:42:00,502.06,UPI / Instant Transfer,Electronics,United States
+TXN_000867,CUST_0004,2024-01-17 10:06:00,167.93,Digital Wallet,Beauty & Personal Care,Singapore
+TXN_000868,CUST_0089,2024-05-19 15:34:00,148.45,Debit Card,Fashion & Apparel,United Kingdom
+TXN_000869,CUST_0013,2024-08-17 04:42:00,48.15,Digital Wallet,Books & Media,Germany
+TXN_000870,CUST_0119,2024-05-04 04:37:00,99.96,Credit Card,Sports & Outdoors,United States
+TXN_000871,CUST_0124,2024-05-30 19:52:00,226.81,Credit Card,Beauty & Personal Care,Singapore
+TXN_000872,CUST_0074,2024-08-08 01:50:00,251.97,Credit Card,Fashion & Apparel,Singapore
+TXN_000873,CUST_0089,2024-11-22 03:12:00,83.41,Digital Wallet,Home & Kitchen,India
+TXN_000874,CUST_0141,2024-02-28 14:20:00,323.0,Credit Card,Home & Kitchen,India
+TXN_000875,CUST_0090,2024-10-19 07:25:00,153.34,Debit Card,Books & Media,United States
+TXN_000876,CUST_0036,2024-09-28 16:58:00,183.77,Credit Card,Books & Media,Australia
+TXN_000877,CUST_0118,2024-12-13 08:53:00,32.98,Digital Wallet,Beauty & Personal Care,Australia
+TXN_000878,CUST_0109,2024-12-15 01:59:00,165.57,UPI / Instant Transfer,Books & Media,Australia
+TXN_000879,CUST_0027,2024-02-15 07:21:00,253.38,Credit Card,Home & Kitchen,United States
+TXN_000880,CUST_0108,2024-12-13 07:55:00,108.28,Digital Wallet,Beauty & Personal Care,UAE
+TXN_000881,CUST_0038,2024-12-02 16:10:00,210.19,Net Banking,Fashion & Apparel,Germany
+TXN_000882,CUST_0010,2024-12-29 17:04:00,1100.82,Digital Wallet,Electronics,Australia
+TXN_000883,CUST_0147,2024-02-02 17:46:00,260.77,Net Banking,Fashion & Apparel,India
+TXN_000884,CUST_0006,2024-04-16 07:18:00,1025.99,Credit Card,Electronics,United Kingdom
+TXN_000885,CUST_0099,2024-12-15 12:49:00,215.06,Digital Wallet,Books & Media,UAE
+TXN_000886,CUST_0041,2024-07-30 15:20:00,58.42,Credit Card,Beauty & Personal Care,Germany
+TXN_000887,CUST_0026,2024-02-16 01:12:00,285.38,UPI / Instant Transfer,Fashion & Apparel,United States
+TXN_000888,CUST_0104,2024-04-29 01:50:00,339.53,Credit Card,Home & Kitchen,United States
+TXN_000889,CUST_0003,2024-04-15 07:57:00,185.51,Credit Card,Books & Media,Singapore
+TXN_000890,CUST_0100,2024-09-18 01:19:00,129.35,Credit Card,Sports & Outdoors,Australia
+TXN_000891,CUST_0023,2024-07-17 15:01:00,1005.01,Net Banking,Electronics,Australia
+TXN_000892,CUST_0083,2024-05-19 04:59:00,33.41,Net Banking,Books & Media,India
+TXN_000893,CUST_0086,2024-11-16 08:42:00,67.6,Credit Card,Sports & Outdoors,Germany
+TXN_000894,CUST_0134,2024-05-27 11:03:00,130.25,Debit Card,Sports & Outdoors,India
+TXN_000895,CUST_0102,2024-09-07 10:24:00,195.26,UPI / Instant Transfer,Sports & Outdoors,UAE
+TXN_000896,CUST_0013,2024-04-28 02:39:00,16.26,Debit Card,Books & Media,UAE
+TXN_000897,CUST_0024,2024-04-02 10:21:00,204.49,Credit Card,Sports & Outdoors,India
+TXN_000898,CUST_0135,2024-04-23 07:31:00,314.58,Digital Wallet,Electronics,Singapore
+TXN_000899,CUST_0133,2024-12-29 15:28:00,204.53,Debit Card,Fashion & Apparel,United Kingdom
+TXN_000900,CUST_0052,2024-10-20 00:35:00,128.04,UPI / Instant Transfer,Books & Media,UAE
+TXN_000901,CUST_0049,2024-04-03 06:39:00,22.34,Digital Wallet,Beauty & Personal Care,Germany
+TXN_000902,CUST_0051,2024-11-17 06:07:00,107.63,Digital Wallet,Home & Kitchen,Singapore
+TXN_000903,CUST_0094,2024-04-24 03:05:00,41.3,Net Banking,Books & Media,United States
+TXN_000904,CUST_0066,2024-10-18 18:06:00,60.41,Credit Card,Sports & Outdoors,Germany
+TXN_000905,CUST_0002,2024-05-11 21:26:00,25.62,Credit Card,Beauty & Personal Care,United States
+TXN_000906,CUST_0116,2024-01-24 07:42:00,197.73,UPI / Instant Transfer,Sports & Outdoors,United States
+TXN_000907,CUST_0039,2024-04-03 14:51:00,42.16,Credit Card,Beauty & Personal Care,United States
+TXN_000908,CUST_0135,2024-12-28 12:10:00,153.78,Debit Card,Fashion & Apparel,Germany
+TXN_000909,CUST_0111,2024-11-06 03:13:00,248.09,Digital Wallet,Sports & Outdoors,Germany
+TXN_000910,CUST_0137,2024-12-29 02:56:00,282.41,UPI / Instant Transfer,Fashion & Apparel,Australia
+TXN_000911,CUST_0050,2024-03-11 12:58:00,45.14,Net Banking,Beauty & Personal Care,United Kingdom
+TXN_000912,CUST_0069,2024-08-09 21:53:00,38.52,Debit Card,Books & Media,United Kingdom
+TXN_000913,CUST_0044,2024-01-10 15:51:00,76.01,UPI / Instant Transfer,Beauty & Personal Care,United Kingdom
+TXN_000914,CUST_0062,2024-11-22 11:35:00,1011.36,Digital Wallet,Electronics,United States
+TXN_000915,CUST_0048,2024-12-08 08:45:00,54.8,Debit Card,Home & Kitchen,Australia
+TXN_000916,CUST_0144,2024-12-26 02:28:00,52.42,Net Banking,Beauty & Personal Care,Germany
+TXN_000917,CUST_0047,2024-09-17 20:07:00,19.98,Net Banking,Sports & Outdoors,India
+TXN_000918,CUST_0135,2024-04-10 01:18:00,138.24,Credit Card,Home & Kitchen,United States
+TXN_000919,CUST_0078,2024-10-11 22:16:00,426.34,Credit Card,Electronics,UAE
+TXN_000920,CUST_0066,2024-02-27 00:11:00,143.82,Debit Card,Fashion & Apparel,United Kingdom
+TXN_000921,CUST_0064,2024-03-09 10:50:00,196.78,Debit Card,Home & Kitchen,Australia
+TXN_000922,CUST_0006,2024-08-12 17:29:00,178.89,Digital Wallet,Sports & Outdoors,United States
+TXN_000923,CUST_0083,2024-03-13 19:56:00,320.66,Net Banking,Home & Kitchen,Australia
+TXN_000924,CUST_0109,2024-11-22 12:18:00,201.07,Digital Wallet,Books & Media,India
+TXN_000925,CUST_0126,2024-01-15 04:55:00,56.22,Net Banking,Beauty & Personal Care,United Kingdom
+TXN_000926,CUST_0058,2024-10-13 07:28:00,404.24,Debit Card,Home & Kitchen,India
+TXN_000927,CUST_0045,2024-08-04 15:20:00,30.23,Credit Card,Books & Media,Germany
+TXN_000928,CUST_0144,2024-02-15 14:38:00,94.55,Credit Card,Books & Media,United Kingdom
+TXN_000929,CUST_0050,2024-05-15 14:47:00,204.94,UPI / Instant Transfer,Beauty & Personal Care,United Kingdom
+TXN_000930,CUST_0016,2024-10-01 05:04:00,124.62,UPI / Instant Transfer,Beauty & Personal Care,Germany
+TXN_000931,CUST_0097,2024-09-22 09:40:00,209.65,Digital Wallet,Fashion & Apparel,Germany
+TXN_000932,CUST_0121,2024-03-06 20:56:00,245.35,Net Banking,Books & Media,Germany
+TXN_000933,CUST_0046,2024-02-09 20:29:00,66.59,Credit Card,Sports & Outdoors,United Kingdom
+TXN_000934,CUST_0135,2024-12-12 04:14:00,127.22,Debit Card,Beauty & Personal Care,United Kingdom
+TXN_000935,CUST_0124,2024-01-17 20:18:00,81.22,UPI / Instant Transfer,Home & Kitchen,Australia
+TXN_000936,CUST_0010,2024-07-15 21:42:00,192.85,Debit Card,Fashion & Apparel,Singapore
+TXN_000937,CUST_0109,2024-03-19 15:52:00,102.72,Debit Card,Sports & Outdoors,UAE
+TXN_000938,CUST_0011,2024-07-07 15:36:00,114.62,Digital Wallet,Sports & Outdoors,UAE
+TXN_000939,CUST_0007,2024-07-19 15:40:00,235.9,Debit Card,Beauty & Personal Care,Singapore
+TXN_000940,CUST_0065,2024-02-26 02:02:00,65.25,Credit Card,Beauty & Personal Care,India
+TXN_000941,CUST_0111,2024-02-01 14:59:00,205.8,Credit Card,Home & Kitchen,Singapore
+TXN_000942,CUST_0115,2024-05-21 10:25:00,363.3,Debit Card,Home & Kitchen,Singapore
+TXN_000943,CUST_0111,2024-07-11 05:39:00,84.17,UPI / Instant Transfer,Fashion & Apparel,UAE
+TXN_000944,CUST_0015,2024-06-29 19:22:00,87.56,Digital Wallet,Beauty & Personal Care,UAE
+TXN_000945,CUST_0028,2024-11-29 18:38:00,48.69,UPI / Instant Transfer,Fashion & Apparel,Australia
+TXN_000946,CUST_0066,2024-01-25 22:30:00,177.24,Credit Card,Beauty & Personal Care,Singapore
+TXN_000947,CUST_0116,2024-12-18 00:39:00,182.31,Credit Card,Sports & Outdoors,United States
+TXN_000948,CUST_0091,2024-07-17 13:09:00,81.5,Net Banking,Books & Media,UAE
+TXN_000949,CUST_0064,2024-02-20 09:25:00,113.28,Debit Card,Books & Media,United States
+TXN_000950,CUST_0005,2024-07-23 20:56:00,60.67,Net Banking,Sports & Outdoors,Australia
+TXN_000951,CUST_0057,2024-06-28 03:39:00,212.64,Digital Wallet,Books & Media,Germany
+TXN_000952,CUST_0133,2024-02-19 09:06:00,220.58,Debit Card,Sports & Outdoors,Australia
+TXN_000953,CUST_0135,2024-08-25 03:23:00,35.42,Net Banking,Sports & Outdoors,United States
+TXN_000954,CUST_0090,2024-09-30 22:44:00,66.71,Credit Card,Beauty & Personal Care,Singapore
+TXN_000955,CUST_0071,2024-01-21 04:28:00,175.94,Net Banking,Fashion & Apparel,Australia
+TXN_000956,CUST_0095,2024-12-20 23:32:00,307.01,Digital Wallet,Home & Kitchen,Singapore
+TXN_000957,CUST_0149,2024-02-24 20:44:00,230.77,Digital Wallet,Sports & Outdoors,United States
+TXN_000958,CUST_0134,2024-07-06 06:37:00,23.63,Credit Card,Sports & Outdoors,Singapore
+TXN_000959,CUST_0139,2024-02-27 21:53:00,123.31,Net Banking,Beauty & Personal Care,Germany
+TXN_000960,CUST_0004,2024-10-05 20:53:00,169.62,UPI / Instant Transfer,Beauty & Personal Care,UAE
+TXN_000961,CUST_0115,2024-03-22 08:35:00,168.52,UPI / Instant Transfer,Beauty & Personal Care,UAE
+TXN_000962,CUST_0076,2024-12-24 04:12:00,205.52,UPI / Instant Transfer,Beauty & Personal Care,United Kingdom
+TXN_000963,CUST_0015,2024-08-24 22:42:00,160.28,Debit Card,Beauty & Personal Care,United Kingdom
+TXN_000964,CUST_0091,2024-04-06 17:46:00,94.57,UPI / Instant Transfer,Books & Media,India
+TXN_000965,CUST_0103,2024-06-28 22:51:00,536.59,UPI / Instant Transfer,Electronics,United States
+TXN_000966,CUST_0063,2024-04-26 18:09:00,119.74,UPI / Instant Transfer,Sports & Outdoors,Australia
+TXN_000967,CUST_0102,2024-12-27 14:53:00,286.73,Debit Card,Fashion & Apparel,UAE
+TXN_000968,CUST_0127,2024-03-31 09:40:00,163.48,Credit Card,Fashion & Apparel,Australia
+TXN_000969,CUST_0032,2024-10-20 16:25:00,227.25,Debit Card,Beauty & Personal Care,UAE
+TXN_000970,CUST_0024,2024-08-19 19:25:00,40.5,Digital Wallet,Sports & Outdoors,United Kingdom
+TXN_000971,CUST_0032,2024-12-14 22:46:00,228.3,Digital Wallet,Sports & Outdoors,United Kingdom
+TXN_000972,CUST_0131,2024-05-03 02:06:00,682.01,Credit Card,Electronics,Singapore
+TXN_000973,CUST_0052,2024-01-04 08:47:00,399.04,Credit Card,Home & Kitchen,United States
+TXN_000974,CUST_0022,2024-01-24 07:35:00,223.95,Credit Card,Home & Kitchen,Australia
+TXN_000975,CUST_0103,2024-12-25 06:47:00,29.82,Credit Card,Beauty & Personal Care,United Kingdom
+TXN_000976,CUST_0042,2024-07-02 21:59:00,301.75,Debit Card,Home & Kitchen,United States
+TXN_000977,CUST_0064,2024-01-13 22:50:00,109.35,Credit Card,Sports & Outdoors,Australia
+TXN_000978,CUST_0081,2024-04-16 01:46:00,217.85,Debit Card,Sports & Outdoors,Australia
+TXN_000979,CUST_0122,2024-05-03 08:46:00,83.18,Debit Card,Sports & Outdoors,United States
+TXN_000980,CUST_0069,2024-09-29 14:35:00,134.86,Debit Card,Sports & Outdoors,United States
+TXN_000981,CUST_0143,2024-11-10 10:27:00,123.11,UPI / Instant Transfer,Books & Media,United Kingdom
+TXN_000982,CUST_0007,2024-09-22 22:20:00,183.92,Credit Card,Sports & Outdoors,United Kingdom
+TXN_000983,CUST_0119,2024-03-19 03:54:00,25.79,Net Banking,Sports & Outdoors,Germany
+TXN_000984,CUST_0033,2024-10-23 01:12:00,42.34,Digital Wallet,Books & Media,India
+TXN_000985,CUST_0077,2024-08-08 14:34:00,114.98,Credit Card,Books & Media,India
+TXN_000986,CUST_0016,2024-02-21 02:04:00,107.15,UPI / Instant Transfer,Sports & Outdoors,UAE
+TXN_000987,CUST_0036,2024-01-09 09:41:00,247.25,Credit Card,Sports & Outdoors,UAE
+TXN_000988,CUST_0020,2024-11-26 06:51:00,181.19,Net Banking,Electronics,Singapore
+TXN_000989,CUST_0046,2024-01-01 11:55:00,60.83,Digital Wallet,Sports & Outdoors,Australia
+TXN_000990,CUST_0090,2024-05-10 01:11:00,167.0,UPI / Instant Transfer,Home & Kitchen,United Kingdom
+TXN_000991,CUST_0021,2024-05-13 16:02:00,96.38,Digital Wallet,Sports & Outdoors,Australia
+TXN_000992,CUST_0019,2024-09-28 13:12:00,333.35,Debit Card,Home & Kitchen,United Kingdom
+TXN_000993,CUST_0094,2024-03-01 06:05:00,215.55,Net Banking,Sports & Outdoors,United Kingdom
+TXN_000994,CUST_0148,2024-11-14 10:43:00,446.72,Credit Card,Electronics,Germany
+TXN_000995,CUST_0085,2024-11-14 05:52:00,118.23,Digital Wallet,Home & Kitchen,Germany
+TXN_000996,CUST_0097,2024-08-18 23:59:00,158.21,Net Banking,Books & Media,Singapore
+TXN_000997,CUST_0063,2024-11-28 12:46:00,703.0,UPI / Instant Transfer,Electronics,Australia
+TXN_000998,CUST_0142,2024-04-02 08:00:00,881.99,Net Banking,Electronics,UAE
+TXN_000999,CUST_0014,2024-07-03 05:57:00,151.92,Digital Wallet,Books & Media,Australia
+TXN_001000,CUST_0006,2024-11-18 14:06:00,236.15,Debit Card,Books & Media,United Kingdom

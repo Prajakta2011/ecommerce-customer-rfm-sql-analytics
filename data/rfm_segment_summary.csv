@@ -1,0 +1,9 @@
+customer_segment,Customer Count,Avg Recency (Days),Avg Frequency,Avg Spend ($),Total Revenue ($),Revenue Share (%)
+Champions,23,12.3,9.83,2520.69,57975.86,24.35
+Loyal Customers,30,22.9,7.73,1761.65,52849.54,22.2
+At-Risk (High Value),21,84.43,8.71,2448.84,51425.7,21.6
+Promising / General,22,41.23,5.09,1063.94,23406.62,9.83
+Need Attention,19,92.37,5.74,1086.05,20634.86,8.67
+New / Recent Customers,17,16.0,4.35,1059.89,18018.12,7.57
+Hibernating / Churned,16,119.56,3.31,550.55,8808.79,3.7
+Potential Loyalists,2,40.0,5.5,2465.46,4930.92,2.07
